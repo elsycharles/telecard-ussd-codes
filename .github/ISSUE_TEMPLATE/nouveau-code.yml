@@ -1,0 +1,45 @@
+name: Proposer un code
+description: Un code USSD qui manque, qui a changé ou qui ne marche plus.
+title: "[Code] "
+labels: ["code"]
+body:
+  - type: dropdown
+    id: operator
+    attributes:
+      label: Opérateur
+      options:
+        - Yas / MVola
+        - Orange / Orange Money
+        - Airtel / Airtel Money
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Le code
+      description: "Tel qu'on le compose. Remplacez votre code secret par {pin}, un numéro par {numero}, un montant par {montant}. N'écrivez jamais votre vrai code secret ni votre numéro."
+      placeholder: "#111*1*6*1*{pin}#"
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Ce qu'il fait
+      placeholder: Solde MVola
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Où l'avez-vous trouvé ?
+      description: Le lien d'une page ou d'une publication de l'opérateur de préférence, sinon n'importe quel lien.
+  - type: dropdown
+    id: tested
+    attributes:
+      label: L'avez-vous essayé ?
+      options:
+        - Oui, il marche
+        - Oui, il ne marche plus
+        - Non
+    validations:
+      required: true

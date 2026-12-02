@@ -1,0 +1,1328 @@
+{
+  "operator": {
+    "id": "orange",
+    "name": "Orange",
+    "money": "Orange Money",
+    "formerNames": [],
+    "mccMnc": [
+      "64602"
+    ],
+    "prefixes": [
+      "032",
+      "037"
+    ],
+    "officialSites": [
+      "orange.mg"
+    ]
+  },
+  "codes": [
+    {
+      "id": "orange-menu",
+      "category": "menus",
+      "title": {
+        "fr": "Offres et services Orange",
+        "mg": "Tolotra sy tolotra Orange",
+        "en": "Orange plans and services"
+      },
+      "code": "#123#",
+      "kind": "menu",
+      "note": "Achat d'offres et de services prépayés ; recharge par carte.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/e-zara.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-allowa",
+      "category": "menus",
+      "title": {
+        "fr": "Allowa : achat d'offres",
+        "mg": "Allowa: fividianana tolotra",
+        "en": "Allowa: buy plans"
+      },
+      "code": "#108#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-solde",
+      "category": "balance",
+      "title": {
+        "fr": "Solde et consommation",
+        "mg": "Fahana sy fanjifana",
+        "en": "Balance and usage"
+      },
+      "code": "#321#",
+      "kind": "check",
+      "note": "Crédit, offres en cours et bonus ; « 1 » pour le détail.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/suivre-ma-consommation.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://mindofahitchhiker.com/getting-a-sim-card-in-madagascar-orange-telma-and-airtel/",
+          "type": "community",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://momocalc.com/codes/ussd/madagascar",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-transfert-credit",
+      "category": "recharge",
+      "title": {
+        "fr": "Transfert de crédit",
+        "mg": "Famindrana fahana",
+        "en": "Credit transfer"
+      },
+      "code": "#232#",
+      "kind": "action",
+      "note": "Vers un autre numéro Orange prépayé.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/e-zara.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-allo-15",
+      "category": "calls",
+      "title": {
+        "fr": "Allo 15 min",
+        "mg": "Allo 15 min",
+        "en": "Allo 15 min"
+      },
+      "code": "109*1*1000",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "15 min tous opérateurs"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/allo.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-allo-90",
+      "category": "calls",
+      "title": {
+        "fr": "Allo 90 min",
+        "mg": "Allo 90 min",
+        "en": "Allo 90 min"
+      },
+      "code": "109*1*5000",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "1 h 30 tous opérateurs"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/allo.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-allo-600",
+      "category": "calls",
+      "title": {
+        "fr": "Allo 600 min",
+        "mg": "Allo 600 min",
+        "en": "Allo 600 min"
+      },
+      "code": "109*1*30000",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "10 h tous opérateurs"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/allo.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-sms-plus",
+      "category": "calls",
+      "title": {
+        "fr": "SMS+",
+        "mg": "SMS+",
+        "en": "SMS+"
+      },
+      "code": "109*4*500",
+      "kind": "action",
+      "offer": {
+        "price": 500,
+        "includes": [
+          "200 SMS tous opérateurs",
+          "SMS illimités vers Orange la nuit"
+        ],
+        "validity": null
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/sms-200-sms-vers-tous-les-oprateurs-et-lillimit-vers-orange-la-nuit.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-1go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama+ 1 Go",
+        "mg": "Akama+ 1 Go",
+        "en": "Akama+ 1 Go"
+      },
+      "code": "109*2*1000",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "1 Go"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-3go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama+ 3 Go",
+        "mg": "Akama+ 3 Go",
+        "en": "Akama+ 3 Go"
+      },
+      "code": "109*2*5000",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "3 Go"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-20go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama+ 20 Go",
+        "mg": "Akama+ 20 Go",
+        "en": "Akama+ 20 Go"
+      },
+      "code": "109*2*30000",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "20 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Go",
+        "mg": "Akama Go",
+        "en": "Akama Go"
+      },
+      "code": "222*1",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "20 Mo"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-go-plus",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Go+",
+        "mg": "Akama Go+",
+        "en": "Akama Go+"
+      },
+      "code": "222*11",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "50 Mo"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-up",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Up",
+        "mg": "Akama Up",
+        "en": "Akama Up"
+      },
+      "code": "222*33",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "130 Mo"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-plus",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Plus",
+        "mg": "Akama Plus",
+        "en": "Akama Plus"
+      },
+      "code": "222*7",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "500 Mo",
+          "500 Mo la nuit"
+        ],
+        "validity": "24h"
+      },
+      "note": "Internet de nuit : de 22 h à 6 h.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-al-1go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Al 1 Go",
+        "mg": "Akama Al 1 Go",
+        "en": "Akama Al 1 Go"
+      },
+      "code": "222*01",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "1 Go",
+          "1 nuit"
+        ],
+        "validity": "24h"
+      },
+      "note": "Internet de nuit : de 22 h à 6 h.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-full",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Full",
+        "mg": "Akama Full",
+        "en": "Akama Full"
+      },
+      "code": "222*77",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "1 Go",
+          "1 Go la nuit"
+        ],
+        "validity": "24h"
+      },
+      "note": "Internet de nuit : de 22 h à 6 h.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-al-2go",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Al 2 Go",
+        "mg": "Akama Al 2 Go",
+        "en": "Akama Al 2 Go"
+      },
+      "code": "222*03",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "2 Go",
+          "3 nuits"
+        ],
+        "validity": "3d"
+      },
+      "note": "Internet de nuit : de 22 h à 6 h.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-akama-fun",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Fun",
+        "mg": "Akama Fun",
+        "en": "Akama Fun"
+      },
+      "code": "222*9",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "1,4 Go"
+        ],
+        "validity": "5d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-mix-kopoze-1000",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 400 Mo",
+        "mg": "Mix Kopoze 400 Mo",
+        "en": "Mix Kopoze 400 Mo"
+      },
+      "code": "109*3*1000",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "10 min",
+          "400 Mo",
+          "50 SMS"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-mix-kopoze-5000",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 2,5 Go",
+        "mg": "Mix Kopoze 2,5 Go",
+        "en": "Mix Kopoze 2,5 Go"
+      },
+      "code": "109*3*5000",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "1 h",
+          "2,5 Go",
+          "250 SMS"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-mix-kopoze-30000",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 15 Go",
+        "mg": "Mix Kopoze 15 Go",
+        "en": "Mix Kopoze 15 Go"
+      },
+      "code": "109*3*30000",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "7 h",
+          "15 Go",
+          "1000 SMS"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-500",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 500",
+        "mg": "Be 500",
+        "en": "Be 500"
+      },
+      "code": "224*1*1",
+      "kind": "action",
+      "offer": {
+        "price": 500,
+        "includes": [
+          "500 Ar de crédit",
+          "25 Mo",
+          "25 SMS"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-1000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 1000",
+        "mg": "Be 1000",
+        "en": "Be 1000"
+      },
+      "code": "224*1*2",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "1 000 Ar de crédit",
+          "40 Mo",
+          "40 SMS"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-2000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 2000",
+        "mg": "Be 2000",
+        "en": "Be 2000"
+      },
+      "code": "224*7*1",
+      "kind": "action",
+      "offer": {
+        "price": 2000,
+        "includes": [
+          "2 000 Ar de crédit",
+          "100 Mo",
+          "50 SMS"
+        ],
+        "validity": "3d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-5000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 5000",
+        "mg": "Be 5000",
+        "en": "Be 5000"
+      },
+      "code": "224*7*2",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "5 000 Ar de crédit",
+          "200 Mo",
+          "100 SMS"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-10000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 10000",
+        "mg": "Be 10000",
+        "en": "Be 10000"
+      },
+      "code": "224*30*1",
+      "kind": "action",
+      "offer": {
+        "price": 10000,
+        "includes": [
+          "10 000 Ar de crédit",
+          "300 Mo",
+          "100 SMS",
+          "5 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-20000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 20000",
+        "mg": "Be 20000",
+        "en": "Be 20000"
+      },
+      "code": "224*30*2",
+      "kind": "action",
+      "offer": {
+        "price": 20000,
+        "includes": [
+          "20 000 Ar de crédit",
+          "500 Mo",
+          "200 SMS",
+          "10 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-30000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 30000",
+        "mg": "Be 30000",
+        "en": "Be 30000"
+      },
+      "code": "224*30*3",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "30 000 Ar de crédit",
+          "1 Go",
+          "400 SMS",
+          "10 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-50000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 50000",
+        "mg": "Be 50000",
+        "en": "Be 50000"
+      },
+      "code": "224*30*4",
+      "kind": "action",
+      "offer": {
+        "price": 50000,
+        "includes": [
+          "50 000 Ar de crédit",
+          "2 Go",
+          "600 SMS",
+          "15 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-100000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 100000",
+        "mg": "Be 100000",
+        "en": "Be 100000"
+      },
+      "code": "224*30*5",
+      "kind": "action",
+      "offer": {
+        "price": 100000,
+        "includes": [
+          "100 000 Ar de crédit",
+          "4 Go",
+          "800 SMS",
+          "30 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-be-150000",
+      "category": "mixed",
+      "title": {
+        "fr": "Be 150000",
+        "mg": "Be 150000",
+        "en": "Be 150000"
+      },
+      "code": "224*30*6",
+      "kind": "action",
+      "offer": {
+        "price": 150000,
+        "includes": [
+          "150 000 Ar de crédit",
+          "6 Go",
+          "900 SMS",
+          "30 min international"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/be.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-roaming",
+      "category": "international",
+      "title": {
+        "fr": "Offres à l'étranger",
+        "mg": "Tolotra any ivelany",
+        "en": "Plans abroad"
+      },
+      "code": "#111#",
+      "kind": "menu",
+      "note": "Roaming : achat d'offres à l'étranger.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-hello-monde-5",
+      "category": "international",
+      "title": {
+        "fr": "Hello Monde 5",
+        "mg": "Hello Monde 5",
+        "en": "Hello Monde 5"
+      },
+      "code": "224*8*1",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "5 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/hello-monde.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-hello-monde-15",
+      "category": "international",
+      "title": {
+        "fr": "Hello Monde 15",
+        "mg": "Hello Monde 15",
+        "en": "Hello Monde 15"
+      },
+      "code": "224*8*2",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "15 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/hello-monde.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-hello-monde-40",
+      "category": "international",
+      "title": {
+        "fr": "Hello Monde 40",
+        "mg": "Hello Monde 40",
+        "en": "Hello Monde 40"
+      },
+      "code": "224*8*3",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "40 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/hello-monde.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-hello-horizon-5",
+      "category": "international",
+      "title": {
+        "fr": "Hello Horizon 5",
+        "mg": "Hello Horizon 5",
+        "en": "Hello Horizon 5"
+      },
+      "code": "224*8*4",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "5 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Italie, Maurice, Émirats arabes unis.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/hello-horizon.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-hello-horizon-15",
+      "category": "international",
+      "title": {
+        "fr": "Hello Horizon 15",
+        "mg": "Hello Horizon 15",
+        "en": "Hello Horizon 15"
+      },
+      "code": "224*8*5",
+      "kind": "action",
+      "offer": {
+        "price": null,
+        "includes": [
+          "15 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Italie, Maurice, Émirats arabes unis.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/hello-horizon.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-numero",
+      "category": "line",
+      "title": {
+        "fr": "Mon numéro",
+        "mg": "Ny laharako",
+        "en": "My number"
+      },
+      "code": "#888#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-reactivation",
+      "category": "line",
+      "title": {
+        "fr": "Réactiver un numéro prépayé",
+        "mg": "Hamelona laharana prépayé",
+        "en": "Reactivate a prepaid number"
+      },
+      "code": "#201#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-phone-moi",
+      "category": "line",
+      "title": {
+        "fr": "Phone-moi (rappelle-moi)",
+        "mg": "Phone-moi (antsoy aho)",
+        "en": "Phone-moi (call me back)"
+      },
+      "code": "225*{numero}",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-partage-sms",
+      "category": "line",
+      "title": {
+        "fr": "Partager des SMS",
+        "mg": "Hizara SMS",
+        "en": "Share SMS"
+      },
+      "code": "444*{numero}*{sms}",
+      "kind": "action",
+      "note": "E-zara SMS, avec le forfait Be SMS.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/comment-partager-des-sms.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money",
+      "category": "money",
+      "title": {
+        "fr": "Menu Orange Money",
+        "mg": "Menu Orange Money",
+        "en": "Orange Money menu"
+      },
+      "code": "#144#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/izycash.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://momocalc.com/codes/ussd/madagascar",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-transfert",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Envoyer de l'argent",
+        "mg": "Mandefa vola",
+        "en": "Send money"
+      },
+      "code": "#144#1#",
+      "kind": "action",
+      "note": "Aussi vers IzyCash, pour quelqu'un sans compte.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-transfert-orange",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Envoyer vers Orange Money",
+        "mg": "Mandefa any amin'ny Orange Money",
+        "en": "Send to Orange Money"
+      },
+      "code": "#144#1*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/alefa-samy-tsika.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/alefa-aminazy.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-retrait",
+      "category": "money-withdrawal",
+      "title": {
+        "fr": "Retrait d'argent",
+        "mg": "Fisintomana vola",
+        "en": "Cash out"
+      },
+      "code": "#144#8#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-achat-credit",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter crédit et forfaits",
+        "mg": "Mividy fahana sy tolotra",
+        "en": "Buy airtime and plans"
+      },
+      "code": "#144#2*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-facture-orange",
+      "category": "money-payment",
+      "title": {
+        "fr": "Payer une facture Orange",
+        "mg": "Mandoa faktiora Orange",
+        "en": "Pay an Orange bill"
+      },
+      "code": "#144#3*1*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/paiement-facture.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/paiement-facture-orange.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-tv",
+      "category": "money-payment",
+      "title": {
+        "fr": "Payer un abonnement TV",
+        "mg": "Mandoa abonnement TV",
+        "en": "Pay a TV subscription"
+      },
+      "code": "#144#3*1*2#",
+      "kind": "action",
+      "note": "Changer de formule ou ajouter un bouquet.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/paiement-facture.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-jirama",
+      "category": "money-payment",
+      "title": {
+        "fr": "Payer la Jirama",
+        "mg": "Mandoa Jirama",
+        "en": "Pay Jirama"
+      },
+      "code": "#144#3*1*3#",
+      "kind": "action",
+      "note": "Énergie : Jirama, Mjiro, Baobab+.",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.orange.mg/fr/paiement-facture.html",
+          "type": "official",
+          "seen": "2026-12-02",
+          "match": "#144#3*1*3"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-marchand",
+      "category": "money-payment",
+      "title": {
+        "fr": "Paiement marchand",
+        "mg": "Fandoavana amin'ny mpivarotra",
+        "en": "Pay a merchant"
+      },
+      "code": "#144#3*2#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-mkajy",
+      "category": "money-savings",
+      "title": {
+        "fr": "Prêt ou épargne M-kajy",
+        "mg": "Fampindramam-bola na tahiry M-kajy",
+        "en": "M-kajy loan or savings"
+      },
+      "code": "#144#4*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-visa",
+      "category": "money-bank",
+      "title": {
+        "fr": "Carte Visa",
+        "mg": "Karatra Visa",
+        "en": "Visa card"
+      },
+      "code": "#144#6#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-money-code-secret",
+      "category": "money-account",
+      "title": {
+        "fr": "Changer le code secret",
+        "mg": "Hanova ny kaody miafina",
+        "en": "Change my PIN"
+      },
+      "code": "#144#5*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}

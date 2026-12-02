@@ -1,0 +1,341 @@
+{
+  "note": "Codes trouvés en parcourant les sites et laissés de côté exprès, avec la raison. La vérification quotidienne ne les signale pas comme nouveaux.",
+  "codes": [
+    {
+      "operator": "yas",
+      "code": "*148*00#",
+      "reason": "Gabarit d'un autre opérateur (Tigo, Tanzanie, prix en TZS) resté sur les pages de yas.mg.",
+      "sources": [
+        "https://www.yas.mg/telma-devient-yas-tout-ce-que-vous-devez-savoir-sur-votre-nouvel-operateur/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*147*00#",
+      "reason": "Même gabarit Tigo : remboursement d'un prêt d'appareil en Tanzanie.",
+      "sources": [
+        "https://www.yas.mg/telma-devient-yas-tout-ce-que-vous-devez-savoir-sur-votre-nouvel-operateur/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#21#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://www.yas.mg/particulier/consumer-faqs/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#61#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://services.yas.mg/services/transfert-renvoi-appel"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#62#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://www.yas.mg/particulier/consumer-faqs/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#67#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://www.yas.mg/particulier/consumer-faqs/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#004#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://services.yas.mg/services/transfert-renvoi-appel"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#31#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://services.yas.mg/mobile/roaming"
+      ]
+    },
+    {
+      "operator": "orange",
+      "code": "#002#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://www.orange.mg/fr/appel-sms.html"
+      ]
+    },
+    {
+      "operator": "orange",
+      "code": "*#06#",
+      "reason": "Code du téléphone (renvoi d'appel, IMEI…), pas un service de l'opérateur.",
+      "sources": [
+        "https://www.orange.mg/fr/esim-assistance.html"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*8*1*2*1*1#",
+      "reason": "Code d'activation Bank to MVola d'une banque que la page ne désigne que par son logo.",
+      "sources": [
+        "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*8*1*3*1*1#",
+      "reason": "Code d'activation Bank to MVola d'une banque que la page ne désigne que par son logo.",
+      "sources": [
+        "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*8*1*5*1*1#",
+      "reason": "Code d'activation Bank to MVola d'une banque que la page ne désigne que par son logo.",
+      "sources": [
+        "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*8*1*6*1*1#",
+      "reason": "Code d'activation Bank to MVola d'une banque que la page ne désigne que par son logo.",
+      "sources": [
+        "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*8*1*7*1*1#",
+      "reason": "Code d'activation Bank to MVola d'une banque que la page ne désigne que par son logo.",
+      "sources": [
+        "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*6*1*{pin}#",
+      "reason": "Proche du code testé #111*1*6*1*2*{pin}#, le seul publié pour le solde MVola.",
+      "sources": [
+        "https://www.madacamp.com/Telma"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*1*5*{numero}*4*2*3*{pin}#",
+      "reason": "Dépense de l'argent tout seul, et une seule source non officielle le donne : il faut un code officiel ou testé.",
+      "sources": [
+        "https://www.madacamp.com/Telma"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*111#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*130#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*105#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*155#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*152#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "*151#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "orange",
+      "code": "*134#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "orange",
+      "code": "*137#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*123#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*111#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*141#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/top-up-and-recharge-guide-madagascar-how-to-buy-data-on-the-road/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*131#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*100#",
+      "reason": "Deux pages du même site se contredisent, et contredisent les sites officiels.",
+      "sources": [
+        "https://voyagiste-madagascar.com/when-your-sim-stops-working-in-madagascar-troubleshooting-guide/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*114*0100#",
+      "reason": "Dépense de l'argent tout seul, et une seule source non officielle le donne : il faut un code officiel ou testé. Les sources (2024, 2025) se contredisent.",
+      "sources": [
+        "https://blog.sahazamarline.com/2024/03/tarifs-des-forfaits-internet-airtel.html"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*114*03000#",
+      "reason": "Dépense de l'argent tout seul, et une seule source non officielle le donne : il faut un code officiel ou testé. Les sources (2024, 2025) se contredisent.",
+      "sources": [
+        "https://blog.sahazamarline.com/2024/03/tarifs-des-forfaits-internet-airtel.html"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*114*41#",
+      "reason": "Dépense de l'argent tout seul, et une seule source non officielle le donne : il faut un code officiel ou testé. Les sources (2024, 2025) se contredisent.",
+      "sources": [
+        "https://www.phonetravelwiz.com/buying-a-sim-card-in-madagascar-guide/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*114*11#",
+      "reason": "Dépense de l'argent tout seul, et une seule source non officielle le donne : il faut un code officiel ou testé. Les sources (2024, 2025) se contredisent.",
+      "sources": [
+        "https://www.phonetravelwiz.com/buying-a-sim-card-in-madagascar-guide/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*100*12#",
+      "reason": "Offre FUN COOL de 2019, plus proposée.",
+      "sources": [
+        "https://twitter.com/airtelmg/status/1127423156627628032"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*100*77#",
+      "reason": "Offres Ser@ d'environ 2021, plus proposées.",
+      "sources": [
+        "https://www.linkedin.com/in/airtel-madagascar-165669a7/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*100*78#",
+      "reason": "Offres Ser@ d'environ 2021, plus proposées.",
+      "sources": [
+        "https://www.linkedin.com/in/airtel-madagascar-165669a7/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*121#",
+      "reason": "Une seule source, qui ne cite pas Airtel.",
+      "sources": [
+        "https://allnetpackages.com/prepaid-sim-cards-in-madagascar/"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "*436*6#",
+      "reason": "momocalc.com le signale comme non confirmé.",
+      "sources": [
+        "https://momocalc.com/codes/ussd/madagascar"
+      ]
+    },
+    {
+      "operator": "orange",
+      "code": "#144*3*1*2*4#",
+      "reason": "Paiement Blueline de 2020, dans un ancien format de menu.",
+      "sources": [
+        "https://x.com/blueline_MG/status/1242036154637201413"
+      ]
+    },
+    {
+      "operator": "airtel",
+      "code": "#436*8*2*1#",
+      "reason": "Paiement Blueline de 2020, dans un ancien format de menu.",
+      "sources": [
+        "https://x.com/blueline_MG/status/1242036154637201413"
+      ]
+    },
+    {
+      "operator": "yas",
+      "code": "#111*1*5*5*4#",
+      "reason": "Paiement Blueline de 2020, dans un ancien format de menu.",
+      "sources": [
+        "https://x.com/blueline_MG/status/1242036154637201413"
+      ]
+    }
+  ]
+}

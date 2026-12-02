@@ -1,0 +1,178 @@
+# Codes USSD de Madagascar
+
+Les codes USSD de **Yas** (ex-Telma) et **MVola**, d'**Orange** et **Orange
+Money**, et d'**Airtel** et **Airtel Money**, rassemblés dans
+[`codes.json`](codes.json). Ils viennent des sites des opérateurs et du web, et
+sont revérifiés chaque jour sur les sites officiels.
+
+Le catalogue est fait pour l'application [TeleCard](https://github.com/elsycharles/telecard-android),
+qui l'intègre et peut importer une version plus récente. Il est libre pour
+tout autre usage :
+
+```
+https://raw.githubusercontent.com/elsycharles/telecard-ussd-codes/main/codes.json
+```
+
+On y trouve des codes simples (`#359#`), des menus (`#144#`), des codes
+enchaînés (`#144#3*1*3#`, `#111*1*4*1#`) et des codes à remplir, avec un code
+secret ou un montant (`#311*{montant}*{numero}*{pin}#`). On y trouve aussi les
+numéros courts qu'Orange fait composer comme un appel (`109*2*1000`).
+
+## D'où vient chaque code
+
+Chaque code cite ses sources (lien et date de lecture) et porte un statut :
+
+| `status` | Signifie |
+|---|---|
+| `official` | Une page ou une publication de l'opérateur lui-même le donne. |
+| `tested` | Quelqu'un l'a composé sur son téléphone et l'a vu marcher (date, sans lien). |
+| `unverified` | Seuls d'autres sites le donnent. À essayer avec prudence. |
+
+| Opérateur | Sources officielles lues | Comment |
+|---|---|---|
+| Yas / MVola | yas.mg, services.yas.mg, mvola.mg | toutes les pages, via leurs plans de site |
+| Orange / Orange Money | orange.mg | toutes les pages liées depuis « Codes utiles » |
+| Airtel / Airtel Money | conditions générales d'Airtel Money, pages Facebook et X d'Airtel | **à la main** : le site airtel.mg ne se lit pas automatiquement |
+
+Airtel publie très peu de codes. La plupart des siens sont donc `unverified` :
+les vôtres sont les bienvenus (voir plus bas).
+
+## Les règles de sécurité
+
+La validation (`ussd_codes/model.py`) refuse de publier un code qui les enfreint :
+
+- **Jamais de code secret dans un code.** Il est toujours un champ `{pin}`, de
+  type `pin`, que l'application masque et ne garde pas.
+- **Jamais de numéro de téléphone** ni de compte : neuf chiffres d'affilée sont
+  refusés. Un numéro est toujours un champ `{numero}`.
+- **Tout ce qui fait quelque chose se confirme.** Acheter, envoyer, retirer,
+  payer, changer un réglage : `kind` vaut `action` et `confirm` vaut `true`.
+  Un transfert, un retrait, un paiement ou un forfait est toujours une `action`.
+- **Un code non vérifié ne dépense jamais d'argent tout seul.** Il peut
+  consulter ou ouvrir un menu, mais pas acheter un forfait ni envoyer un montant.
+  Pour ça, il faut une source officielle ou un test.
+- **Une source « officielle » est sur un site de l'opérateur.** La liste de ses
+  sites est dans `sources/<opérateur>.json`.
+
+## Format (schema 1)
+
+```json
+{
+  "schema": 1,
+  "updatedAt": "2026-12-02",
+  "checkedAt": "2026-12-02",
+  "country": "MG",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "TeleCard USSD codes, https://github.com/elsycharles/telecard-ussd-codes",
+  "categories": [{ "id": "balance", "title": { "fr": "Solde et suivi", "mg": "…", "en": "…" } }],
+  "operators": [
+    { "id": "yas", "name": "Yas", "money": "MVola", "formerNames": ["Telma"],
+      "mccMnc": ["64604"], "prefixes": ["034", "038"] }
+  ],
+  "codes": [
+    {
+      "id": "yas-transfert-credit",
+      "operator": "yas",
+      "category": "recharge",
+      "title": { "fr": "Envoyer du crédit", "mg": "Mandefa fahana", "en": "Send airtime" },
+      "code": "#311*{montant}*{numero}*{pin}#",
+      "dial": "ussd",
+      "kind": "action",
+      "confirm": true,
+      "fields": [
+        { "name": "montant", "type": "amount", "label": { "fr": "Montant", "mg": "Vola", "en": "Amount" } },
+        { "name": "numero", "type": "phone", "label": { "fr": "Numéro", "mg": "Laharana", "en": "Phone number" } },
+        { "name": "pin", "type": "pin", "label": { "fr": "Code secret", "mg": "Kaody miafina", "en": "PIN" } }
+      ],
+      "status": "official",
+      "sources": [{ "type": "official", "seen": "2026-12-02", "url": "https://services.yas.mg/services/transfert-credit" }],
+      "note": "150 Ar par transfert. …"
+    }
+  ]
+}
+```
+
+- `code` : ce qui se compose ; les `{champs}` sont remplis au moment de lancer le code.
+- `dial` : `ussd`, ou `call` pour un numéro court composé comme un appel (Orange : `109*2*1000`).
+- `kind` : `check` (lit un solde, un numéro), `menu` (ouvre un menu à suivre à
+  l'écran) ou `action` (fait quelque chose : `confirm` vaut alors `true`).
+- `fields[].type` : `pin` (secret), `phone`, `amount` (en ariary) ou `number`.
+- `offer` (forfaits) : `price` en ariary TTC, `includes` tels que l'opérateur les
+  écrit, `validity` (`24h`, `48h`, `7d`, `30d`…). Un prix peut changer :
+  l'opérateur le rappelle avant de débiter.
+- `category` : la section d'affichage. Les sections `money…` sont celles du
+  service d'argent mobile de l'opérateur (`operators[].money`).
+- `mccMnc` et `prefixes` permettent de retrouver l'opérateur d'une carte SIM.
+- `title` et les libellés sont en français, en malgache et en anglais.
+- `updatedAt` est la date du dernier changement d'un code, et `checkedAt` celle
+  de la dernière vérification complète des pages officielles.
+
+## Comment ça marche
+
+`sources/` contient un fichier par opérateur, écrit à la main. `codes.json` est
+généré à partir de ces fichiers, et ne doit jamais être modifié directement.
+
+[`.github/workflows/verify.yml`](.github/workflows/verify.yml) tourne chaque
+jour, et à la demande depuis l'onglet *Actions* :
+
+1. il lance les tests ;
+2. il relit chaque page officielle citée, avec un robot identifié
+   (`TeleCardUssdCodesBot`) qui respecte `robots.txt` ;
+3. si chaque code officiel est toujours sur sa page, il met `checkedAt` à jour.
+   Il liste aussi les codes vus sur ces pages qui ne sont ni dans le
+   catalogue, ni dans [`excluded.json`](excluded.json).
+
+Si un code a disparu de sa page, ou si une page ne répond plus, **rien n'est
+modifié**. L'exécution échoue et GitHub envoie un e-mail : un robot ne retire et
+ne change jamais un code.
+
+## Proposer un code
+
+- **Le plus simple** : [ouvrir une issue « Proposer un code »](../../issues/new?template=nouveau-code.yml).
+  Écrivez `{pin}` à la place de votre code secret, et `{numero}` à la place d'un
+  numéro. N'écrivez jamais votre vrai code secret.
+- **Directement** : ajoutez une entrée dans `sources/<opérateur>.json`, lancez
+  `python -m ussd_codes.build`, puis ouvrez une pull request avec `codes.json`.
+  Pour un code essayé sur votre téléphone, la source s'écrit
+  `{"type": "tested", "seen": "AAAA-MM-JJ"}`.
+
+## Codes écartés
+
+[`excluded.json`](excluded.json) liste les codes trouvés et laissés de côté
+exprès, chacun avec sa raison et sa source :
+
+- les codes du téléphone (renvoi d'appel, IMEI), qui ne sont pas des services
+  de l'opérateur ;
+- un gabarit d'un autre opérateur (Tigo, Tanzanie) resté sur des pages de yas.mg ;
+- des codes de sites qui se contredisent, ou qui contredisent l'opérateur ;
+- des achats et des envois donnés par une seule source non officielle ;
+- des offres qui ne sont plus proposées.
+
+## Maintenance
+
+```sh
+python -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest -q                  # tests, hors ligne
+python -m ussd_codes.build           # sources/ -> codes.json
+python -m ussd_codes.build --check   # valide codes.json, et vérifie qu'il suit sources/
+python -m ussd_codes.verify          # relit les pages officielles
+```
+
+## Licence
+
+Copyright (C) 2026 Elsy Charles.
+
+* **Données** : `codes.json`, `sources/*.json` et `excluded.json` sont des
+  données ouvertes sous licence [CC BY-SA 4.0](LICENSE-DATA). Vous pouvez les
+  réutiliser, y compris commercialement, en citant « TeleCard USSD codes,
+  https://github.com/elsycharles/telecard-ussd-codes » et en partageant vos
+  données dérivées sous la même licence. Ces deux mentions figurent aussi dans
+  `codes.json` (`license`, `attribution`).
+* **Code** : `ussd_codes/` et `tests/` sont des logiciels libres sous
+  [GNU General Public License v3.0](LICENSE) ou toute version ultérieure.
+
+Les codes sont fournis tels quels, sans garantie : un opérateur peut les changer
+à tout moment. Vérifiez le montant avant de valider une opération. Yas, MVola,
+Orange, Orange Money, Airtel et Airtel Money sont des marques de leurs
+propriétaires respectifs. Ce projet n'est affilié à aucun opérateur.

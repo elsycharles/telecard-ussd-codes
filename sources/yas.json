@@ -1,0 +1,2044 @@
+{
+  "operator": {
+    "id": "yas",
+    "name": "Yas",
+    "money": "MVola",
+    "formerNames": [
+      "Telma"
+    ],
+    "mccMnc": [
+      "64604"
+    ],
+    "prefixes": [
+      "034",
+      "038"
+    ],
+    "officialSites": [
+      "yas.mg",
+      "mvola.mg",
+      "telma.net",
+      "x.com/yas_Madagascar"
+    ]
+  },
+  "codes": [
+    {
+      "id": "yas-menu",
+      "category": "menus",
+      "title": {
+        "fr": "Menu Yas et MVola",
+        "mg": "Menu Yas sy MVola",
+        "en": "Yas and MVola menu"
+      },
+      "code": "#111#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/ios",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.madacamp.com/Telma",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-forfaits",
+      "category": "menus",
+      "title": {
+        "fr": "Forfaits et suivi data",
+        "mg": "Tolotra sy fanaraha-maso data",
+        "en": "Plans and data usage"
+      },
+      "code": "#322#",
+      "kind": "menu",
+      "note": "Menu général des forfaits ; le suivi de la consommation data est gratuit.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-solde",
+      "category": "balance",
+      "title": {
+        "fr": "Solde et bonus",
+        "mg": "Fahana sy bonus",
+        "en": "Balance and bonuses"
+      },
+      "code": "#359#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/services/comment-recharger-compte",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-info-credit",
+      "category": "balance",
+      "title": {
+        "fr": "Info crédit",
+        "mg": "Fahana ambiny",
+        "en": "Airtime balance"
+      },
+      "code": "#357#",
+      "kind": "check",
+      "note": "yas.mg/particulier/forfaits-mobiles l'affiche aussi pour activer des forfaits Net : sans doute une erreur de la page.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/yas_Madagascar/status/600280143211458560",
+          "type": "official",
+          "seen": "2026-12-02",
+          "published": "2015-05-18"
+        }
+      ]
+    },
+    {
+      "id": "yas-solde-data",
+      "category": "balance",
+      "title": {
+        "fr": "Solde internet",
+        "mg": "Data ambiny",
+        "en": "Data balance"
+      },
+      "code": "#358#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.madacamp.com/Telma",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-recharge",
+      "category": "recharge",
+      "title": {
+        "fr": "Recharger avec une carte",
+        "mg": "Hameno amin'ny karatra",
+        "en": "Top up with a card"
+      },
+      "code": "#321*{recharge}#",
+      "kind": "action",
+      "note": "Les 14 chiffres de la carte à gratter.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/services/comment-recharger-compte",
+          "type": "official",
+          "seen": "2026-12-02",
+          "match": "#321*14 chiffres"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02",
+          "match": "#321*code de recharge"
+        },
+        {
+          "url": "https://www.madacamp.com/Telma",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-transfert-credit",
+      "category": "recharge",
+      "title": {
+        "fr": "Envoyer du crédit",
+        "mg": "Mandefa fahana",
+        "en": "Send airtime"
+      },
+      "code": "#311*{montant}*{numero}*{pin}#",
+      "kind": "action",
+      "note": "150 Ar par transfert. Le code PIN est celui du transfert de crédit (#120#, ou le 343).",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/services/transfert-credit",
+          "type": "official",
+          "seen": "2026-12-02",
+          "match": "#311*Montant"
+        }
+      ]
+    },
+    {
+      "id": "yas-partage-credit",
+      "category": "recharge",
+      "title": {
+        "fr": "Partager du crédit",
+        "mg": "Mizara fahana",
+        "en": "Share airtime"
+      },
+      "code": "#111*4#",
+      "kind": "action",
+      "note": "150 Ar par transfert.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/services-et-divertissements/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-sos-credit",
+      "category": "recharge",
+      "title": {
+        "fr": "SOS Crédit",
+        "mg": "SOS Crédit",
+        "en": "SOS Credit"
+      },
+      "code": "#111*3#",
+      "kind": "action",
+      "note": "Gratuit si remboursé sous 72 h, puis 10 à 30 % de frais.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/services-et-divertissements/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-sos-credit-ami",
+      "category": "recharge",
+      "title": {
+        "fr": "Demander du crédit à un ami",
+        "mg": "Mangataka fahana amin'ny namana",
+        "en": "Ask a friend for credit"
+      },
+      "code": "#111*3*1#",
+      "kind": "menu",
+      "note": "5 demandes par jour.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/services/sos-credit-sos-offre",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-sos-credit-yas",
+      "category": "recharge",
+      "title": {
+        "fr": "Emprunter du crédit à Yas",
+        "mg": "Mindrana fahana amin'i Yas",
+        "en": "Borrow credit from Yas"
+      },
+      "code": "#111*3*2#",
+      "kind": "action",
+      "note": "Gratuit si remboursé sous 72 h, puis 10 à 30 % de frais.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/services/sos-credit-sos-offre",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-sos-offre",
+      "category": "recharge",
+      "title": {
+        "fr": "Emprunter une offre à Yas",
+        "mg": "Mindrana tolotra amin'i Yas",
+        "en": "Borrow a plan from Yas"
+      },
+      "code": "#111*3*3#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/services/sos-credit-sos-offre",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-100",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 100",
+        "mg": "Ye'low 100",
+        "en": "Ye'low 100"
+      },
+      "code": "#322*67#",
+      "kind": "action",
+      "offer": {
+        "price": 100,
+        "includes": [
+          "20 Mo",
+          "20 SMS"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-200",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 200",
+        "mg": "Ye'low 200",
+        "en": "Ye'low 200"
+      },
+      "code": "#322*63#",
+      "kind": "action",
+      "offer": {
+        "price": 200,
+        "includes": [
+          "40 Mo",
+          "40 SMS"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-500",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 500",
+        "mg": "Ye'low 500",
+        "en": "Ye'low 500"
+      },
+      "code": "#322*65#",
+      "kind": "action",
+      "offer": {
+        "price": 500,
+        "includes": [
+          "130 Mo"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-one",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low One",
+        "mg": "Ye'low One",
+        "en": "Ye'low One"
+      },
+      "code": "#322*64#",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "1 Go"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-1000",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 1000",
+        "mg": "Ye'low 1000",
+        "en": "Ye'low 1000"
+      },
+      "code": "#322*66#",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "100 Mo",
+          "100 SMS"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-2000",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 2000",
+        "mg": "Ye'low 2000",
+        "en": "Ye'low 2000"
+      },
+      "code": "#322*68#",
+      "kind": "action",
+      "offer": {
+        "price": 2000,
+        "includes": [
+          "450 Mo"
+        ],
+        "validity": "48h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-2500",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low 2500",
+        "mg": "Ye'low 2500",
+        "en": "Ye'low 2500"
+      },
+      "code": "#322*69#",
+      "kind": "action",
+      "offer": {
+        "price": 2500,
+        "includes": [
+          "2,4 Go"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-week-3000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Week 3000",
+        "mg": "Net Week 3000",
+        "en": "Net Week 3000"
+      },
+      "code": "#322*70#",
+      "kind": "action",
+      "offer": {
+        "price": 3000,
+        "includes": [
+          "700 Mo"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-week-5000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Week 5000",
+        "mg": "Net Week 5000",
+        "en": "Net Week 5000"
+      },
+      "code": "#322*71#",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "1,2 Go"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-week-10000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Week 10000",
+        "mg": "Net Week 10000",
+        "en": "Net Week 10000"
+      },
+      "code": "#322*73#",
+      "kind": "action",
+      "offer": {
+        "price": 10000,
+        "includes": [
+          "3 Go"
+        ],
+        "validity": "7d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-15000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 15000",
+        "mg": "Net Month 15000",
+        "en": "Net Month 15000"
+      },
+      "code": "#322*80#",
+      "kind": "action",
+      "offer": {
+        "price": 15000,
+        "includes": [
+          "2,5 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-25000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 25000",
+        "mg": "Net Month 25000",
+        "en": "Net Month 25000"
+      },
+      "code": "#322*8#",
+      "kind": "action",
+      "offer": {
+        "price": 25000,
+        "includes": [
+          "4,5 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-30000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 30000",
+        "mg": "Net Month 30000",
+        "en": "Net Month 30000"
+      },
+      "code": "#322*9#",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "30 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-75000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 75000",
+        "mg": "Net Month 75000",
+        "en": "Net Month 75000"
+      },
+      "code": "#322*13#",
+      "kind": "action",
+      "offer": {
+        "price": 75000,
+        "includes": [
+          "75 Go"
+        ],
+        "validity": "30d"
+      },
+      "note": "yas.mg/codes-ussd-yas-madagascar… indique 15 Go.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-125000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 125000",
+        "mg": "Net Month 125000",
+        "en": "Net Month 125000"
+      },
+      "code": "#322*17#",
+      "kind": "action",
+      "offer": {
+        "price": 125000,
+        "includes": [
+          "29 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-175000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 175000",
+        "mg": "Net Month 175000",
+        "en": "Net Month 175000"
+      },
+      "code": "#322*19#",
+      "kind": "action",
+      "offer": {
+        "price": 175000,
+        "includes": [
+          "58 Go"
+        ],
+        "validity": "30d"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-net-month-200000",
+      "category": "internet",
+      "title": {
+        "fr": "Net Month 200000",
+        "mg": "Net Month 200000",
+        "en": "Net Month 200000"
+      },
+      "code": "#322*15#",
+      "kind": "action",
+      "offer": {
+        "price": 200000,
+        "includes": [
+          "250 Go"
+        ],
+        "validity": "30d"
+      },
+      "note": "yas.mg/codes-ussd-yas-madagascar… indique 100 Go.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/telma-net",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-yelow-sms",
+      "category": "calls",
+      "title": {
+        "fr": "Ye'low SMS",
+        "mg": "Ye'low SMS",
+        "en": "Ye'low SMS"
+      },
+      "code": "#322*62#",
+      "kind": "action",
+      "offer": {
+        "price": 200,
+        "includes": [
+          "125 SMS"
+        ],
+        "validity": "24h"
+      },
+      "note": "100 SMS vers Yas, 25 vers les autres opérateurs ; une souscription par jour.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/mobile/offres/ye-low",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mora-500",
+      "category": "mixed",
+      "title": {
+        "fr": "M'Ora 500",
+        "mg": "M'Ora 500",
+        "en": "M'Ora 500"
+      },
+      "code": "#322*20#",
+      "kind": "action",
+      "offer": {
+        "price": 500,
+        "includes": [
+          "500 Ar de crédit",
+          "25 Mo",
+          "25 SMS"
+        ],
+        "validity": "24h"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/m-ora",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mora-one",
+      "category": "mixed",
+      "title": {
+        "fr": "M'Ora One",
+        "mg": "M'Ora One",
+        "en": "M'Ora One"
+      },
+      "code": "#322*21#",
+      "kind": "action",
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "1 000 Ar de crédit",
+          "40 Mo",
+          "40 SMS"
+        ],
+        "validity": "24h"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/m-ora",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mora-2000",
+      "category": "mixed",
+      "title": {
+        "fr": "M'Ora +2000",
+        "mg": "M'Ora +2000",
+        "en": "M'Ora +2000"
+      },
+      "code": "#322*32#",
+      "kind": "action",
+      "offer": {
+        "price": 2000,
+        "includes": [
+          "2 000 Ar de crédit",
+          "100 Mo",
+          "50 SMS"
+        ],
+        "validity": "2d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/m-ora",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mora-5000",
+      "category": "mixed",
+      "title": {
+        "fr": "M'Ora +5000",
+        "mg": "M'Ora +5000",
+        "en": "M'Ora +5000"
+      },
+      "code": "#322*35#",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "5 000 Ar de crédit",
+          "200 Mo",
+          "100 SMS"
+        ],
+        "validity": "7d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/m-ora",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-first-premium",
+      "category": "mixed",
+      "title": {
+        "fr": "First Premium",
+        "mg": "First Premium",
+        "en": "First Premium"
+      },
+      "code": "#322*91#",
+      "kind": "action",
+      "offer": {
+        "price": 10000,
+        "includes": [
+          "10 000 Ar de crédit",
+          "350 Mo",
+          "100 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/first",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-first-premium-plus",
+      "category": "mixed",
+      "title": {
+        "fr": "First Premium +",
+        "mg": "First Premium +",
+        "en": "First Premium +"
+      },
+      "code": "#322*92#",
+      "kind": "action",
+      "offer": {
+        "price": 15000,
+        "includes": [
+          "15 000 Ar de crédit",
+          "5 min international",
+          "500 Mo",
+          "150 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/first",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-first-prestige",
+      "category": "mixed",
+      "title": {
+        "fr": "First Prestige",
+        "mg": "First Prestige",
+        "en": "First Prestige"
+      },
+      "code": "#322*93#",
+      "kind": "action",
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "30 000 Ar de crédit",
+          "10 min international",
+          "20 Go",
+          "400 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/first",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-first-royal",
+      "category": "mixed",
+      "title": {
+        "fr": "First Royal",
+        "mg": "First Royal",
+        "en": "First Royal"
+      },
+      "code": "#322*95#",
+      "kind": "action",
+      "offer": {
+        "price": 50000,
+        "includes": [
+          "50 000 Ar de crédit",
+          "15 min international",
+          "40 Go",
+          "700 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Renouvellement automatique.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/first",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mora-international",
+      "category": "international",
+      "title": {
+        "fr": "M'Ora International",
+        "mg": "M'Ora International",
+        "en": "M'Ora International"
+      },
+      "code": "#322*52#",
+      "kind": "action",
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "15 min vers l'international"
+        ],
+        "validity": "24h"
+      },
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/m-ora",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-france-7",
+      "category": "international",
+      "title": {
+        "fr": "Roaming France 7",
+        "mg": "Roaming France 7",
+        "en": "Roaming France 7"
+      },
+      "code": "#322*110#",
+      "kind": "action",
+      "offer": {
+        "price": 12000,
+        "includes": [
+          "1 Go",
+          "5 SMS"
+        ],
+        "validity": "7d"
+      },
+      "note": "En France, chez Free Mobile et SFR.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-france-14",
+      "category": "international",
+      "title": {
+        "fr": "Roaming France 14",
+        "mg": "Roaming France 14",
+        "en": "Roaming France 14"
+      },
+      "code": "#322*111#",
+      "kind": "action",
+      "offer": {
+        "price": 60000,
+        "includes": [
+          "6,5 Go",
+          "15 SMS"
+        ],
+        "validity": "14d"
+      },
+      "note": "En France, chez Free Mobile et SFR.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-france-30",
+      "category": "international",
+      "title": {
+        "fr": "Roaming France 30",
+        "mg": "Roaming France 30",
+        "en": "Roaming France 30"
+      },
+      "code": "#322*112#",
+      "kind": "action",
+      "offer": {
+        "price": 100000,
+        "includes": [
+          "12 Go",
+          "20 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "En France, chez Free Mobile et SFR.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-yas-35000",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Yas 35 000",
+        "mg": "Roaming Yas 35 000",
+        "en": "Roaming Yas 35 000"
+      },
+      "code": "#322*120#",
+      "kind": "action",
+      "offer": {
+        "price": 35000,
+        "includes": [
+          "5 min",
+          "700 Mo",
+          "15 SMS"
+        ],
+        "validity": "7d"
+      },
+      "note": "Comores, Sénégal et Tanzanie.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-yas-65000",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Yas 65 000",
+        "mg": "Roaming Yas 65 000",
+        "en": "Roaming Yas 65 000"
+      },
+      "code": "#322*121#",
+      "kind": "action",
+      "offer": {
+        "price": 65000,
+        "includes": [
+          "10 min",
+          "2 Go",
+          "15 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Comores, Sénégal et Tanzanie.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-yas-100000",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Yas 100 000",
+        "mg": "Roaming Yas 100 000",
+        "en": "Roaming Yas 100 000"
+      },
+      "code": "#322*122#",
+      "kind": "action",
+      "offer": {
+        "price": 100000,
+        "includes": [
+          "15 min",
+          "4,2 Go",
+          "15 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Comores, Sénégal et Tanzanie.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-saudi-7",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Saudi 7",
+        "mg": "Roaming Saudi 7",
+        "en": "Roaming Saudi 7"
+      },
+      "code": "#322*130#",
+      "kind": "action",
+      "offer": {
+        "price": 70000,
+        "includes": [
+          "700 Mo"
+        ],
+        "validity": "7d"
+      },
+      "note": "Arabie saoudite.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-saudi-14",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Saudi 14",
+        "mg": "Roaming Saudi 14",
+        "en": "Roaming Saudi 14"
+      },
+      "code": "#322*131#",
+      "kind": "action",
+      "offer": {
+        "price": 132000,
+        "includes": [
+          "10 min",
+          "1 Go"
+        ],
+        "validity": "14d"
+      },
+      "note": "Arabie saoudite.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-roaming-saudi-30",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Saudi 30",
+        "mg": "Roaming Saudi 30",
+        "en": "Roaming Saudi 30"
+      },
+      "code": "#322*132#",
+      "kind": "action",
+      "offer": {
+        "price": 350000,
+        "includes": [
+          "20 min",
+          "3 Go"
+        ],
+        "validity": "30d"
+      },
+      "note": "Arabie saoudite.",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/offres/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-numero",
+      "category": "line",
+      "title": {
+        "fr": "Mon numéro",
+        "mg": "Ny laharako",
+        "en": "My number"
+      },
+      "code": "#120#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.yas.mg/particulier/consumer-faqs/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://services.yas.mg/mobile/roaming",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.madacamp.com/Telma",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-recuperer-numero",
+      "category": "line",
+      "title": {
+        "fr": "Récupérer son numéro (nouvelle SIM)",
+        "mg": "Hamerina ny laharako (SIM vaovao)",
+        "en": "Recover my number (new SIM)"
+      },
+      "code": "#111*4*9#",
+      "kind": "action",
+      "note": "Après avoir bloqué l'ancienne SIM au 800 (ou au 807 pour MVola) et acheté une nouvelle SIM.",
+      "sources": [
+        {
+          "url": "https://services.yas.mg/internet/5g",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola",
+      "category": "money",
+      "title": {
+        "fr": "Menu MVola",
+        "mg": "Menu MVola",
+        "en": "MVola menu"
+      },
+      "code": "#111*1#",
+      "kind": "menu",
+      "note": "Relevé des opérations, et tous les services MVola.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/depot-retrait-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.mvola.mg/cbto-mvola/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-solde",
+      "category": "money",
+      "title": {
+        "fr": "Solde MVola",
+        "mg": "Tahiry MVola",
+        "en": "MVola balance"
+      },
+      "code": "#111*1*6*1*2*{pin}#",
+      "kind": "check",
+      "note": "2 consultations gratuites par jour, puis 125 Ar (mvola.mg/tarifs).",
+      "sources": [
+        {
+          "type": "tested",
+          "seen": "2026-12-01",
+          "note": "Composé sur un téléphone Yas : la réponse donne le solde."
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-transfert",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Envoyer de l'argent",
+        "mg": "Mandefa vola",
+        "en": "Send money"
+      },
+      "code": "#111*1*2#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/transfert-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.madacamp.com/Telma",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-erreur-destinataire",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Récupérer un envoi au mauvais numéro",
+        "mg": "Hamerina vola diso nalefa",
+        "en": "Recover money sent by mistake"
+      },
+      "code": "#111*1*6*13#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/transfert-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-retrait-agent",
+      "category": "money-withdrawal",
+      "title": {
+        "fr": "Retrait chez un agent",
+        "mg": "Misintona amin'ny agent",
+        "en": "Cash out at an agent"
+      },
+      "code": "#111*1*4*1#",
+      "kind": "action",
+      "note": "Chez un PoP MVola, un Cash Point ou un Yas Store.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/depot-retrait-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-retrait-dab",
+      "category": "money-withdrawal",
+      "title": {
+        "fr": "Retrait au DAB BRED",
+        "mg": "Misintona amin'ny DAB BRED",
+        "en": "Cash out at a BRED ATM"
+      },
+      "code": "#111*1*4*2#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/depot-retrait-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-achat-credit",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter du crédit",
+        "mg": "Mividy fahana",
+        "en": "Buy airtime"
+      },
+      "code": "#111*1*1*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/achat-credit-offre/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-achat-credit-autre",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter du crédit pour un autre",
+        "mg": "Mividy fahana ho an'olon-kafa",
+        "en": "Buy airtime for someone"
+      },
+      "code": "#111*1*1*2#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/achat-credit-offre/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-achat-offre",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter une offre",
+        "mg": "Mividy tolotra",
+        "en": "Buy a plan"
+      },
+      "code": "#111*1*1*3#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/achat-credit-offre/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-achat-offre-autre",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter une offre pour un autre",
+        "mg": "Mividy tolotra ho an'olon-kafa",
+        "en": "Buy a plan for someone"
+      },
+      "code": "#111*1*1*5#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/achat-credit-offre/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-paiements",
+      "category": "money-payment",
+      "title": {
+        "fr": "Paiements (TPE, demandes)",
+        "mg": "Fandoavana (TPE, fangatahana)",
+        "en": "Payments (card terminal, requests)"
+      },
+      "code": "#111*1*5#",
+      "kind": "action",
+      "note": "Valider un paiement sur TPE, ou accepter une demande d'argent.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-commercant-qr-code/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-payer",
+      "category": "money-payment",
+      "title": {
+        "fr": "Payer un achat ou une facture",
+        "mg": "Mandoa vidiana na faktiora",
+        "en": "Pay a purchase or a bill"
+      },
+      "code": "#111*1*5*3#",
+      "kind": "action",
+      "note": "Eau, électricité, commerçants.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-commercant-qr-code/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.mvola.mg/paiement-facture-et-partenaires/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-jirama-kwh",
+      "category": "money-payment",
+      "title": {
+        "fr": "Acheter des kWh Jirama",
+        "mg": "Mividy kWh Jirama",
+        "en": "Buy Jirama electricity"
+      },
+      "code": "#111*1*5*3*1#",
+      "kind": "action",
+      "note": "Compteur prépayé.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-facture-et-partenaires/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-jirama-releve",
+      "category": "money-payment",
+      "title": {
+        "fr": "Jirama : relevé et factures",
+        "mg": "Jirama: kaontera sy faktiora",
+        "en": "Jirama: meter reading and bills"
+      },
+      "code": "#111*1*5*3*2#",
+      "kind": "action",
+      "note": "Un auto-relevé coûte 250 Ar.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-facture-et-partenaires/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-tv",
+      "category": "money-payment",
+      "title": {
+        "fr": "Payer un abonnement TV",
+        "mg": "Mandoa abonnement TV",
+        "en": "Pay a TV subscription"
+      },
+      "code": "#111*1*5*5#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-facture-et-partenaires/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-assure",
+      "category": "money-payment",
+      "title": {
+        "fr": "MVola Assure (scolarité)",
+        "mg": "MVola Assure (fianarana)",
+        "en": "MVola Assure (school)"
+      },
+      "code": "#111*1*5*4*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-assure/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-epargne",
+      "category": "money-savings",
+      "title": {
+        "fr": "MVola Epargne",
+        "mg": "MVola Epargne",
+        "en": "MVola Savings"
+      },
+      "code": "#111*1*3*1*1#",
+      "kind": "action",
+      "note": "Activer le compte et accéder au menu.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-epargne/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-epargne-simulation",
+      "category": "money-savings",
+      "title": {
+        "fr": "Simuler une épargne",
+        "mg": "Manandrana tahiry",
+        "en": "Simulate savings"
+      },
+      "code": "#111*1*3*1#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-epargne/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-credit",
+      "category": "money-savings",
+      "title": {
+        "fr": "Crédit MVola",
+        "mg": "Indram-bola MVola",
+        "en": "MVola credit"
+      },
+      "code": "#111*1*3*2#",
+      "kind": "menu",
+      "note": "Les tarifs du crédit y sont donnés.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/tarifs/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-avance",
+      "category": "money-savings",
+      "title": {
+        "fr": "MVola Avance",
+        "mg": "MVola Avance",
+        "en": "MVola Advance"
+      },
+      "code": "#111*1*3*2*1#",
+      "kind": "action",
+      "note": "Demander, rembourser ou consulter une Avance. Frais de 8 à 12 %.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-avance/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-avance-repertoire",
+      "category": "money-savings",
+      "title": {
+        "fr": "Qui peut rembourser mon Avance",
+        "mg": "Iza no afaka mamerina ny Avance-ko",
+        "en": "Who can repay my Advance"
+      },
+      "code": "#111*1*3*2*1*4#",
+      "kind": "action",
+      "note": "Le répertoire MVola Avance.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-avance/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-avance-rembourser-autre",
+      "category": "money-savings",
+      "title": {
+        "fr": "Rembourser l'Avance d'un proche",
+        "mg": "Mamerina ny Avance an'olon-kafa",
+        "en": "Repay someone's Advance"
+      },
+      "code": "#111*1*3*2*1*2*2#",
+      "kind": "action",
+      "note": "Il faut d'abord être dans son répertoire MVola Avance.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-avance/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-banque",
+      "category": "money-bank",
+      "title": {
+        "fr": "Relier MVola à ma banque",
+        "mg": "Hampifandray MVola sy ny banky",
+        "en": "Link MVola to my bank"
+      },
+      "code": "#111*1*8#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://mvola.mg/paiements-entrants-b2b/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-bank-to-mvola",
+      "category": "money-bank",
+      "title": {
+        "fr": "Banque vers MVola",
+        "mg": "Banky mankany MVola",
+        "en": "Bank to MVola"
+      },
+      "code": "#111*1*8*1#",
+      "kind": "action",
+      "note": "Puis choisir sa banque ; sert aussi à obtenir un code temporaire (OTP).",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-bred-activation",
+      "category": "money-bank",
+      "title": {
+        "fr": "Code d'activation BRED",
+        "mg": "Kaody fampandehanana BRED",
+        "en": "BRED activation code"
+      },
+      "code": "#111*1*8*1*1*1*1#",
+      "kind": "action",
+      "note": "Bank to MVola, BRED Madagasikara : code valable 30 minutes.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/mvola-to-bank-bank-to-mvola/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-visa",
+      "category": "money-bank",
+      "title": {
+        "fr": "Carte Visa MVola",
+        "mg": "Karatra Visa MVola",
+        "en": "MVola Visa card"
+      },
+      "code": "#111*1*6*9#",
+      "kind": "action",
+      "note": "Activer la carte et suivre ses opérations.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/la-carte-visa-mvola/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-compte",
+      "category": "money-account",
+      "title": {
+        "fr": "Mon compte MVola",
+        "mg": "Ny kaonty MVola-ko",
+        "en": "My MVola account"
+      },
+      "code": "#111*1*6#",
+      "kind": "menu",
+      "note": "Notamment pour relier son adresse e-mail.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/paiement-commercant-qr-code/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://www.mvola.mg/paiement-facture-et-partenaires/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yas-mvola-debloquer",
+      "category": "money-account",
+      "title": {
+        "fr": "Débloquer mon code secret",
+        "mg": "Hanokatra ny kaody miafina",
+        "en": "Unblock my PIN"
+      },
+      "code": "#111*1*6*7#",
+      "kind": "action",
+      "note": "Possible seul si le solde est inférieur à 10 000 Ar.",
+      "sources": [
+        {
+          "url": "https://www.mvola.mg/transfert-dargent/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}

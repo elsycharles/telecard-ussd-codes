@@ -1,0 +1,161 @@
+{
+  "operator": {
+    "id": "airtel",
+    "name": "Airtel",
+    "money": "Airtel Money",
+    "formerNames": [],
+    "mccMnc": [
+      "64601"
+    ],
+    "prefixes": [
+      "033"
+    ],
+    "officialSites": [
+      "airtel.mg",
+      "cdn-webportal.airtelstream.net/website/madagascar",
+      "facebook.com/airtelmg",
+      "facebook.com/AirtelMoneymg",
+      "x.com/airtelmg"
+    ]
+  },
+  "codes": [
+    {
+      "id": "airtel-net-mlay",
+      "category": "internet",
+      "title": {
+        "fr": "Forfaits Net M'Lay",
+        "mg": "Tolotra Net M'Lay",
+        "en": "Net M'Lay data plans"
+      },
+      "code": "*114#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://agoramada.com/t/recherche-d-une-offre-internet-connexion-wifi-a-100-000-ar/9862",
+          "type": "community",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://blog.sahazamarline.com/2024/03/tarifs-des-forfaits-internet-airtel.html",
+          "type": "community",
+          "seen": "2026-12-02",
+          "match": "*114*"
+        }
+      ]
+    },
+    {
+      "id": "airtel-solde-data",
+      "category": "balance",
+      "title": {
+        "fr": "Solde internet",
+        "mg": "Data ambiny",
+        "en": "Data balance"
+      },
+      "code": "*999*114#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://blog.sahazamarline.com/2024/03/tarifs-des-forfaits-internet-airtel.html",
+          "type": "community",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://mindofahitchhiker.com/getting-a-sim-card-in-madagascar-orange-telma-and-airtel/",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "airtel-money",
+      "category": "money",
+      "title": {
+        "fr": "Menu Airtel Money",
+        "mg": "Menu Airtel Money",
+        "en": "Airtel Money menu"
+      },
+      "code": "*436#",
+      "kind": "menu",
+      "note": "Les conditions générales (août 2025) y placent aussi l'auto-reversement d'une erreur.",
+      "sources": [
+        {
+          "url": "https://m.facebook.com/airtelmg/photos/airtel-money-le-menu-est-aussi-disponible-par-code-ussd-436/749742561752301/",
+          "type": "official",
+          "seen": "2026-12-02"
+        },
+        {
+          "url": "https://x.com/airtelmg/status/1239401092380872704",
+          "type": "official",
+          "seen": "2026-12-02",
+          "published": "2020-03-16"
+        },
+        {
+          "url": "https://cdn-webportal.airtelstream.net/website/madagascar/assets/pdf/AMCM-Conditions-Generales-utilisation-version-aout-2025.pdf",
+          "type": "official",
+          "seen": "2026-12-02",
+          "match": "*436 #"
+        },
+        {
+          "url": "https://momocalc.com/codes/ussd/madagascar",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "airtel-money-solde",
+      "category": "money",
+      "title": {
+        "fr": "Solde Airtel Money",
+        "mg": "Vola ao amin'ny Airtel Money",
+        "en": "Airtel Money balance"
+      },
+      "code": "*436*5#",
+      "kind": "menu",
+      "note": "Le code secret est demandé. momocalc.com doute de ce code ; Airtel publie *436*5*3# pour une banque.",
+      "sources": [
+        {
+          "url": "https://support.taptapsend.com/hc/fr-fr/articles/18250724508051-Conseils-de-retrait-Airtel",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "airtel-money-transfert",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Envoyer vers Airtel Money",
+        "mg": "Mandefa any amin'ny Airtel Money",
+        "en": "Send to Airtel Money"
+      },
+      "code": "*436*2*1*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://momocalc.com/codes/ussd/madagascar",
+          "type": "community",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "airtel-money-societe-generale",
+      "category": "money-bank",
+      "title": {
+        "fr": "Relier mon compte Société Générale",
+        "mg": "Hampifandray amin'ny Société Générale",
+        "en": "Link my Société Générale account"
+      },
+      "code": "*436*5*3#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/AirtelMoneymg/videos/associez-votre-compte-airtel-money-avec-votre-compte-bancaire-societe-general-ma/1365998081022276/",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}
