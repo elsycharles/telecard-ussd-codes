@@ -79,7 +79,7 @@ def test_a_robot_that_fails_keeps_yesterday_s_plans(tmp_path, monkeypatch):
     (tmp_path / "yas-plans.json").write_text(json.dumps(yesterday), encoding="utf-8")
     Robots(monkeypatch, ConnectionError("HTTP 503"))
     failures = update.run_scrapers(None, "2026-12-02", {"yas": YAS}, tmp_path)
-    assert failures and "HTTP 503" in failures[0]
+    assert failures and "HTTP 503" in failures[0][1]
     assert json.loads((tmp_path / "yas-plans.json").read_text())["codes"] == [plan()]
 
 
@@ -89,7 +89,7 @@ def test_a_robot_that_suddenly_finds_half_as_much_is_not_believed(tmp_path, monk
         json.dumps({"operator": "yas", "name": "Yas plans", "codes": many}), encoding="utf-8")
     Robots(monkeypatch, many[:3])
     failures = update.run_scrapers(None, "2026-12-02", {"yas": YAS}, tmp_path)
-    assert failures and "found 3, had 10" in failures[0]
+    assert failures and "found 3, had 10" in failures[0][1]
     assert len(json.loads((tmp_path / "yas-plans.json").read_text())["codes"]) == 10
 
 
@@ -113,3 +113,14 @@ def test_changes_are_counted():
     before = {"codes": [{"id": "a", "x": 1}, {"id": "b", "x": 1}]}
     after = {"codes": [{"id": "a", "x": 2}, {"id": "c", "x": 1}]}
     assert update.changes(before, after) == "+1 −1 ~1"
+
+
+def test_a_problem_only_fails_the_run_when_it_lasts_into_a_second_day():
+    state = {}
+    first = update.remember_problems(state, [("https://www.yas.mg/a", "Could not read a")], "2026-12-02")
+    assert first == [], "a slow morning sends no email"
+    second = update.remember_problems(state, [("https://www.yas.mg/a", "Could not read a")], "2026-12-03")
+    assert second == ["Could not read a"]
+    assert state["failing"] == {"https://www.yas.mg/a": "2026-12-02"}
+    update.remember_problems(state, [], "2026-12-04")
+    assert state["failing"] == {}, "a problem that went away is forgotten"

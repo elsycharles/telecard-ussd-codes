@@ -12,8 +12,9 @@
    the catalogue; it is back the day it reappears. state.json remembers since when.
 3. codes.json is rebuilt.
 
-Anything that went wrong makes the command fail after doing all it could, so the
-scheduled workflow is marked failed and GitHub sends an email. Codes found on an
+Anything still going wrong the day after it started makes the command fail after
+doing all it could, so the scheduled workflow is marked failed and GitHub sends an
+email. Every run lists every problem in its summary, even on the first day. Codes found on an
 official page that nobody has described yet are written to new-codes.md, which the
 workflow turns into an issue.
 """
@@ -71,8 +72,10 @@ def keep_dates(previous: dict | None, entries: list[dict]) -> list[dict]:
     return kept
 
 
-def run_scrapers(fetcher, today: str, operators: dict[str, Operator], directory: Path = build.SCRAPED) -> list[str]:
-    """Writes scraped/*.json; returns what failed."""
+def run_scrapers(
+    fetcher, today: str, operators: dict[str, Operator], directory: Path = build.SCRAPED
+) -> list[tuple[str, str]]:
+    """Writes scraped/*.json; returns what failed, as (robot, what happened)."""
     failures = []
     for file_id, label, operator_id, collect in SCRAPERS:
         path = directory / f"{file_id}.json"
@@ -90,7 +93,7 @@ def run_scrapers(fetcher, today: str, operators: dict[str, Operator], directory:
             print(f"{label}: {len(entries)} codes")
         except Exception as error:  # noqa: BLE001 - every robot gets its chance
             traceback.print_exc()
-            failures.append(f"{label}: {error} (yesterday's list kept)")
+            failures.append((label, f"{label}: {error} (yesterday's list kept)"))
     return failures
 
 
@@ -112,6 +115,17 @@ def check_official_pages(fetcher, today: str, state_path: Path = build.STATE):
     return report, state
 
 
+def remember_problems(state: dict, problems: list[tuple[str, str]], today: str) -> list[str]:
+    """Remembers since when each problem has been there; returns the ones from before today.
+
+    A problem that lasts into a second day fails the run, so GitHub sends an email. A
+    slow site on a bad morning does not, and a problem that went away is forgotten.
+    """
+    failing = state.get("failing", {})
+    state["failing"] = {key: failing.get(key, today) for key, _ in problems}
+    return [message for key, message in problems if state["failing"][key] < today]
+
+
 def changes(before: dict | None, after: dict) -> str:
     """'+3 −1 ~2': codes added, removed and changed between two catalogues."""
     old = {c["id"]: c for c in (before or {}).get("codes", [])}
@@ -128,14 +142,19 @@ def main(argv: list[str] | None = None) -> int:
     operators = {o.id: o for o in build.read_curated()[0]}
     before = build.load()
 
-    failures = run_scrapers(fetcher, today, operators)
+    problems = run_scrapers(fetcher, today, operators)
     report, state = check_official_pages(fetcher, today)
-    failures += report.problems
+    problems += [(entry.split(": ", 1)[0], f"Could not read {entry}") for entry in report.unreachable]
+    problems += [
+        (url, f"Most codes vanished from {url}: page reworked? Its codes were left as they were.")
+        for url in report.changed_pages
+    ]
+    lasting = remember_problems(state, problems, today)
     # The day is only "checked" when every site was read; a missing code is counted from it.
     state["checkedAt"] = today
     write_json(build.STATE, state)
 
-    build.build(checked_at=today if not failures else before.get("checkedAt"))
+    build.build(checked_at=today if not problems else before.get("checkedAt"))
     after = build.load()
     difference = changes(before, after)
 
@@ -143,8 +162,10 @@ def main(argv: list[str] | None = None) -> int:
     gone = sorted(build.gone_codes(state))
     if gone:
         text += "\n\nLeft out, gone from their official pages for days: " + ", ".join(gone)
-    if failures:
-        text += "\n\nFailures:\n" + "\n".join(f"- {f}" for f in failures)
+    if problems:
+        text += "\n\nProblems (an email if they are still there tomorrow):\n" + "\n".join(
+            f"- {message} (since {state['failing'][key]})" for key, message in problems
+        )
     text = f"Catalogue: {difference}\n\n" + text
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
@@ -167,7 +188,7 @@ def main(argv: list[str] | None = None) -> int:
     elif NEW_CODES.exists():
         NEW_CODES.unlink()
 
-    return 1 if failures else 0
+    return 1 if lasting else 0
 
 
 if __name__ == "__main__":

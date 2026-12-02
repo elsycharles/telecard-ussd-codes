@@ -150,7 +150,10 @@ Les robots ne peuvent pas casser le catalogue :
 - ce qu'écrit un robot passe par les mêmes règles de sécurité qu'un code écrit à
   la main.
 
-Dans ces trois cas l'exécution est marquée en échec, et GitHub envoie un e-mail.
+Chaque page est essayée trois fois, avec de la patience : certains sites sont
+lents. Un problème qui dure encore le lendemain marque l'exécution en échec, et
+GitHub envoie un e-mail ; le résumé de chaque exécution les liste tous, dès le
+premier jour.
 
 ## Proposer un code
 

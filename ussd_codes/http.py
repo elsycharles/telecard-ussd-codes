@@ -12,7 +12,9 @@ USER_AGENT = (
     "TeleCardUssdCodesBot/1.0 "
     "(+https://github.com/elsycharles/telecard-ussd-codes)"
 )
-TIMEOUT = 30
+TIMEOUT = (15, 60)  # seconds to connect, seconds to read
+ATTEMPTS = 3
+RETRY_PAUSE = 10  # seconds, times the attempt
 PAUSE = 1.0  # seconds between two pages
 
 
@@ -53,7 +55,17 @@ class Fetcher:
             wait = PAUSE - (time.monotonic() - self._last_request)
             if wait > 0:
                 time.sleep(wait)
-        self._last_request = time.monotonic()
-        response = self.session.get(url, timeout=TIMEOUT)
-        response.raise_for_status()
-        return response
+        # A slow site is not a broken one: yas.mg can take more than half a minute for a
+        # page, and a network blip is not a reason to wait until tomorrow.
+        for attempt in range(1, ATTEMPTS + 1):
+            self._last_request = time.monotonic()
+            try:
+                response = self.session.get(url, timeout=TIMEOUT)
+                if response.status_code < 500 or attempt == ATTEMPTS:
+                    response.raise_for_status()
+                    return response
+            except (requests.ConnectionError, requests.Timeout):
+                if attempt == ATTEMPTS:
+                    raise
+            time.sleep(RETRY_PAUSE * attempt)
+        raise RuntimeError("unreachable")  # the loop always returns or raises
