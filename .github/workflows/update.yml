@@ -1,0 +1,81 @@
+name: Update USSD codes
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # every day, 08:17 in Madagascar
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-ussd-codes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Read the operators' sites and update the codes
+        id: update
+        continue-on-error: true
+        run: python -m ussd_codes.update
+
+      - name: Validate codes.json
+        run: python -m ussd_codes.build --check
+
+      - name: Publish
+        env:
+          CHANGES: ${{ steps.update.outputs.changes }}
+        run: |
+          git add codes.json scraped state.json
+          if git diff --cached --quiet; then
+            echo "Nothing to publish"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${CHANGES}" = "+0 −0 ~0" ]; then
+            git commit -m "Codes checked on $(date -u +%Y-%m-%d)"
+          else
+            git commit -m "Codes updated on $(date -u +%Y-%m-%d) (${CHANGES:-see the run})"
+          fi
+          git push
+
+      - name: Ask about new codes
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --state open --label nouveaux-codes --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ -f new-codes.md ]; then
+            gh label create nouveaux-codes --color FBCA04 --description "Codes vus sur une page officielle, à classer" --force
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file new-codes.md
+            else
+              gh issue create --title "Nouveaux codes à classer" --label nouveaux-codes --body-file new-codes.md
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Plus aucun code à classer."
+          fi
+
+      - name: Report failures
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error::A site could not be read, or looked reworked: its previous data was kept. See the update step."
+          exit 1
