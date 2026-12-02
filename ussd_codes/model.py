@@ -82,6 +82,10 @@ class ValidationError(ValueError):
     """A code is inconsistent and must not be published."""
 
 
+class ScrapeError(RuntimeError):
+    """A page could not be read, or did not hold what it should."""
+
+
 @dataclass(frozen=True)
 class Operator:
     id: str

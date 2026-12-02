@@ -1,43 +1,35 @@
-"""Reads the operators' official pages again and checks they still give each code.
+"""Looks for each hand-written code on the official pages that give it.
 
-    python -m ussd_codes.verify
+For every official source a robot can read (not a social network, not a PDF), the
+page is downloaded and every code citing it is looked for. Codes the page shows
+that neither the catalogue nor excluded.json has are listed, for a person to look at.
 
-For every official source a robot can read (not a social network, not a PDF),
-the page is downloaded and every code citing it must still be on it. Codes the
-page shows that neither the catalogue nor excluded.json has are listed, for a
-person to look at.
-
-When every page still shows its codes, codes.json gets today's checkedAt.
-Otherwise nothing is changed and the command fails, so the scheduled workflow
-is reported as failed and GitHub sends an email: a code is never removed or
-changed by a robot.
+A page that suddenly shows less than half of the codes it used to is treated as a
+page that was reworked, not as codes that were withdrawn: its codes are left as
+they were, and the run says so.
 """
 
 from __future__ import annotations
 
-import datetime as dt
 import json
-import os
 import re
-import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-from bs4 import BeautifulSoup
-
 from . import build
-from .http import Fetcher
 from .model import Code, Source
+from .text import soup
 
 # What a USSD code looks like in a page's text.
 _CODE_IN_TEXT = re.compile(r"[#*]\d{2,4}(?:[*#]\d{1,6})*#")
 
+# Below this share of its codes, a page is taken to have been reworked.
+CHANGED_PAGE_SHARE = 0.5
+CHANGED_PAGE_MIN_CODES = 3
+
 
 def page_text(html: str) -> str:
-    soup = BeautifulSoup(html, "html.parser")
-    for tag in soup(["script", "style", "noscript", "svg"]):
-        tag.decompose()
-    return soup.get_text(" ")
+    return soup(html).get_text(" ")
 
 
 def compact(text: str) -> str:
@@ -56,15 +48,28 @@ def needle(code: Code, source: Source) -> str:
 
 @dataclass
 class Report:
-    missing: list[str] = field(default_factory=list)  # "id: code not on url"
+    found: dict[str, set[str]] = field(default_factory=lambda: defaultdict(set))  # id -> urls
+    missing: dict[str, set[str]] = field(default_factory=lambda: defaultdict(set))  # id -> urls
     unreachable: list[str] = field(default_factory=list)  # "url: error"
+    changed_pages: list[str] = field(default_factory=list)  # pages that lost most of their codes
     new: dict[str, set[str]] = field(default_factory=lambda: defaultdict(set))  # url -> codes
     checked_pages: int = 0
     checked_codes: int = 0
 
+    def status(self, code_id: str) -> str | None:
+        """'found' on at least one page, 'missing' from every page read, None if unknown."""
+        if self.found.get(code_id):
+            return "found"
+        if self.missing.get(code_id):
+            return "missing"
+        return None
+
     @property
-    def ok(self) -> bool:
-        return not self.missing and not self.unreachable
+    def problems(self) -> list[str]:
+        return [f"Could not read {u}" for u in self.unreachable] + [
+            f"Most codes vanished from {u}: page reworked? Its codes were left as they were."
+            for u in self.changed_pages
+        ]
 
 
 def excluded_codes(path=build.ROOT / "excluded.json") -> set[str]:
@@ -75,14 +80,15 @@ def excluded_codes(path=build.ROOT / "excluded.json") -> set[str]:
     return {compact(entry["code"]) for entry in document["codes"]}
 
 
-def verify(codes: list[Code], fetcher: Fetcher, excluded: set[str] = frozenset()) -> Report:
+def verify(codes: list[Code], fetcher, excluded: set[str] = frozenset(), known: set[str] = frozenset()) -> Report:
+    """Reads every official page the codes cite, once."""
     report = Report()
     by_url: dict[str, list[tuple[Code, Source]]] = defaultdict(list)
     for code in codes:
         for source in code.sources:
             if source.type == "official" and source.is_checkable:
                 by_url[source.url].append((code, source))
-    known = {compact(c.code) for c in codes} | set(excluded)
+    everything = {compact(c.code) for c in codes} | set(excluded) | {compact(k) for k in known}
 
     for url, cited in sorted(by_url.items()):
         try:
@@ -91,44 +97,30 @@ def verify(codes: list[Code], fetcher: Fetcher, excluded: set[str] = frozenset()
             report.unreachable.append(f"{url}: {error}")
             continue
         report.checked_pages += 1
+        absent = [code for code, source in cited if needle(code, source) not in text]
+        if len(cited) >= CHANGED_PAGE_MIN_CODES and len(absent) > len(cited) * CHANGED_PAGE_SHARE:
+            report.changed_pages.append(url)
+            continue
         for code, source in cited:
             report.checked_codes += 1
-            if needle(code, source) not in text:
-                report.missing.append(f"{code.id}: {code.code} is no longer on {url}")
-        for found in _CODE_IN_TEXT.findall(text):
-            if found not in known:
-                report.new[url].add(found)
+            (report.missing if code in absent else report.found)[code.id].add(url)
+        for shown in _CODE_IN_TEXT.findall(text):
+            if shown not in everything:
+                report.new[url].add(shown)
     return report
 
 
 def summary(report: Report) -> str:
-    lines = [
-        f"{report.checked_codes} official citations checked on {report.checked_pages} pages.",
-    ]
-    if report.missing:
-        lines += ["", "Codes no longer on their official page:"] + [f"- {m}" for m in report.missing]
-    if report.unreachable:
-        lines += ["", "Pages that could not be read:"] + [f"- {u}" for u in report.unreachable]
+    lines = [f"{report.checked_codes} official citations checked on {report.checked_pages} pages."]
+    gone = sorted(i for i in report.missing if not report.found.get(i))
+    if gone:
+        lines += ["", "Codes no longer on any of their official pages:"] + [
+            f"- {i}: {', '.join(sorted(report.missing[i]))}" for i in gone
+        ]
+    if report.problems:
+        lines += ["", "Problems:"] + [f"- {p}" for p in report.problems]
     if report.new:
         lines += ["", "Codes on official pages that are not in the catalogue (to look at):"]
-        for url, found in sorted(report.new.items()):
-            lines.append(f"- {url}: {', '.join(sorted(found))}")
+        for url, shown in sorted(report.new.items()):
+            lines.append(f"- {url}: {', '.join(sorted(shown))}")
     return "\n".join(lines)
-
-
-def main(argv: list[str] | None = None) -> int:
-    _, codes = build.read_sources()
-    report = verify(codes, Fetcher(), excluded_codes())
-    text = summary(report)
-    print(text)
-    step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if step_summary:
-        with open(step_summary, "a", encoding="utf-8") as handle:
-            handle.write("## Official pages\n\n" + text + "\n")
-    if not report.ok:
-        return 1
-    return build.build(checked_at=dt.date.today().isoformat())
-
-
-if __name__ == "__main__":
-    sys.exit(main())

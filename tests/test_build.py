@@ -57,11 +57,19 @@ def test_no_published_code_holds_a_secret_or_a_phone_number():
         assert not any(len(part) >= 9 for part in literal.replace("#", "*").split("*")), code["id"]
 
 
+def paths(tmp_path):
+    """A catalogue of its own: sources, robots' files, state and output in a temporary folder."""
+    return {
+        "scraped": tmp_path / "scraped",
+        "state": tmp_path / "state.json",
+    }
+
+
 def test_sections_come_in_display_order(tmp_path):
     sources = tmp_path / "sources"
     write(sources, [check_code("yas-numero", "#120#", "line"), check_code()])
     output = tmp_path / "codes.json"
-    build.build(sources, output, today="2026-12-02")
+    build.build(sources, output, today="2026-12-02", **paths(tmp_path))
     ids = [c["id"] for c in json.loads(output.read_text())["codes"]]
     assert ids == ["yas-solde", "yas-numero"]
 
@@ -70,14 +78,14 @@ def test_updated_at_moves_only_when_a_code_changes(tmp_path):
     sources = tmp_path / "sources"
     output = tmp_path / "codes.json"
     write(sources, [check_code()])
-    build.build(sources, output, today="2026-12-01")
-    build.build(sources, output, checked_at="2026-12-02", today="2026-12-02")
+    build.build(sources, output, today="2026-12-01", **paths(tmp_path))
+    build.build(sources, output, checked_at="2026-12-02", today="2026-12-02", **paths(tmp_path))
     document = json.loads(output.read_text())
     assert document["updatedAt"] == "2026-12-01"
     assert document["checkedAt"] == "2026-12-02"
 
     write(sources, [check_code(value="#357#")])
-    build.build(sources, output, today="2026-12-03")
+    build.build(sources, output, today="2026-12-03", **paths(tmp_path))
     document = json.loads(output.read_text())
     assert document["updatedAt"] == "2026-12-03"
     assert document["checkedAt"] == "2026-12-02"
@@ -87,10 +95,10 @@ def test_a_stale_catalogue_fails_the_check(tmp_path):
     sources = tmp_path / "sources"
     output = tmp_path / "codes.json"
     write(sources, [check_code()])
-    build.build(sources, output, today="2026-12-01")
-    assert build.check(sources, output) == 0
+    build.build(sources, output, today="2026-12-01", **paths(tmp_path))
+    assert build.check(sources, output, **paths(tmp_path)) == 0
     write(sources, [check_code(value="#357#")])
-    assert build.check(sources, output) == 1
+    assert build.check(sources, output, **paths(tmp_path)) == 1
 
 
 def test_an_invalid_source_is_never_published(tmp_path):
@@ -98,5 +106,5 @@ def test_an_invalid_source_is_never_published(tmp_path):
     output = tmp_path / "codes.json"
     write(sources, [check_code(value="#359")])
     with pytest.raises(ValidationError):
-        build.build(sources, output, today="2026-12-01")
+        build.build(sources, output, today="2026-12-01", **paths(tmp_path))
     assert not output.exists()

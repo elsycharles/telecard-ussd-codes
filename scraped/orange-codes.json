@@ -1,0 +1,312 @@
+{
+  "operator": "orange",
+  "name": "Orange useful codes",
+  "codes": [
+    {
+      "id": "orange-allowa-achat-doffres",
+      "category": "menus",
+      "title": {
+        "fr": "Allowa / Achat d'offres",
+        "mg": "Allowa / Achat d'offres",
+        "en": "Allowa / Achat d'offres"
+      },
+      "code": "#108#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-roaming-achat-doffres-a-letranger",
+      "category": "international",
+      "title": {
+        "fr": "Roaming / Achat d'offres à l'étranger",
+        "mg": "Roaming / Achat d'offres à l'étranger",
+        "en": "Roaming / Achat d'offres à l'étranger"
+      },
+      "code": "#111#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-achat-doffres-et-services-prepayes",
+      "category": "menus",
+      "title": {
+        "fr": "Achat d'offres et services prépayés",
+        "mg": "Achat d'offres et services prépayés",
+        "en": "Achat d'offres et services prépayés"
+      },
+      "code": "#123#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-orange-money",
+      "category": "money",
+      "title": {
+        "fr": "Orange Money",
+        "mg": "Orange Money",
+        "en": "Orange Money"
+      },
+      "code": "#144#",
+      "kind": "menu",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-transfert-dargent",
+      "category": "money-transfer",
+      "title": {
+        "fr": "Transfert d'argent",
+        "mg": "Transfert d'argent",
+        "en": "Transfert d'argent"
+      },
+      "code": "#144#1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-retrait-dargent",
+      "category": "money-withdrawal",
+      "title": {
+        "fr": "Retrait d'argent",
+        "mg": "Retrait d'argent",
+        "en": "Retrait d'argent"
+      },
+      "code": "#144#8#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-changement-code-secret",
+      "category": "money-account",
+      "title": {
+        "fr": "Changement code secret",
+        "mg": "Changement code secret",
+        "en": "Changement code secret"
+      },
+      "code": "#144#5*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-achat-credit-et-forfait-orange",
+      "category": "money-payment",
+      "title": {
+        "fr": "Achat crédit et forfait Orange",
+        "mg": "Achat crédit et forfait Orange",
+        "en": "Achat crédit et forfait Orange"
+      },
+      "code": "#144#2*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-paiement-jirama",
+      "category": "money-payment",
+      "title": {
+        "fr": "Paiement Jirama",
+        "mg": "Paiement Jirama",
+        "en": "Paiement Jirama"
+      },
+      "code": "#144#3*1*3#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-paiement-marchand",
+      "category": "money-payment",
+      "title": {
+        "fr": "Paiement marchand",
+        "mg": "Paiement marchand",
+        "en": "Paiement marchand"
+      },
+      "code": "#144#3*2#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-pret-ou-epargne-m-kajy",
+      "category": "money-savings",
+      "title": {
+        "fr": "Prêt ou épargne M-kajy",
+        "mg": "Prêt ou épargne M-kajy",
+        "en": "Prêt ou épargne M-kajy"
+      },
+      "code": "#144#4*1#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-carte-visa",
+      "category": "money-bank",
+      "title": {
+        "fr": "Carte Visa",
+        "mg": "Carte Visa",
+        "en": "Carte Visa"
+      },
+      "code": "#144#6#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-reactivation-du-numero-prepaye",
+      "category": "line",
+      "title": {
+        "fr": "Réactivation du numéro prépayé",
+        "mg": "Réactivation du numéro prépayé",
+        "en": "Réactivation du numéro prépayé"
+      },
+      "code": "#201#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-transfert-de-credit",
+      "category": "recharge",
+      "title": {
+        "fr": "Transfert de crédit",
+        "mg": "Transfert de crédit",
+        "en": "Transfert de crédit"
+      },
+      "code": "#232#",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-envoi-de-phone-moi",
+      "category": "line",
+      "title": {
+        "fr": "Envoi de Phone-moi",
+        "mg": "Envoi de Phone-moi",
+        "en": "Envoi de Phone-moi"
+      },
+      "code": "225*{numero}",
+      "kind": "action",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-consultation-de-solde",
+      "category": "balance",
+      "title": {
+        "fr": "Consultation de solde",
+        "mg": "Consultation de solde",
+        "en": "Consultation de solde"
+      },
+      "code": "#321#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "orange-consultation-du-numero-dappel",
+      "category": "line",
+      "title": {
+        "fr": "Consultation du numéro d'appel",
+        "mg": "Consultation du numéro d'appel",
+        "en": "Consultation du numéro d'appel"
+      },
+      "code": "#888#",
+      "kind": "check",
+      "sources": [
+        {
+          "url": "https://www.orange.mg/fr/codes-utiles.html",
+          "type": "official",
+          "seen": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}

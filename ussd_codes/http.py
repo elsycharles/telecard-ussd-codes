@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import time
 import urllib.robotparser
 from urllib.parse import urlparse
 
@@ -12,6 +13,7 @@ USER_AGENT = (
     "(+https://github.com/elsycharles/telecard-ussd-codes)"
 )
 TIMEOUT = 30
+PAUSE = 1.0  # seconds between two pages
 
 
 class Fetcher:
@@ -23,6 +25,7 @@ class Fetcher:
             {"User-Agent": USER_AGENT, "Accept-Language": "fr,en;q=0.8"}
         )
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        self._last_request: float | None = None
 
     def _allowed(self, url: str) -> bool:
         parts = urlparse(url)
@@ -44,6 +47,13 @@ class Fetcher:
     def get(self, url: str) -> requests.Response:
         if not self._allowed(url):
             raise PermissionError(f"robots.txt disallows {url}")
+        # One page at a time, with a pause between them: the operators' sites are read
+        # once a day, and there is no reason to read them any faster than a person would.
+        if self._last_request is not None:
+            wait = PAUSE - (time.monotonic() - self._last_request)
+            if wait > 0:
+                time.sleep(wait)
+        self._last_request = time.monotonic()
         response = self.session.get(url, timeout=TIMEOUT)
         response.raise_for_status()
         return response

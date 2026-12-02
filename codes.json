@@ -538,24 +538,19 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
         "price": 100,
         "includes": [
           "20 Mo",
-          "20 SMS"
+          "20 SMS vers Yas"
         ],
         "validity": "24h"
       }
@@ -579,24 +574,19 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
         "price": 200,
         "includes": [
           "40 Mo",
-          "40 SMS"
+          "40 SMS vers Yas"
         ],
         "validity": "24h"
       }
@@ -620,63 +610,18 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
         "price": 500,
         "includes": [
           "130 Mo"
-        ],
-        "validity": "24h"
-      }
-    },
-    {
-      "id": "yas-yelow-one",
-      "operator": "yas",
-      "category": "internet",
-      "title": {
-        "fr": "Ye'low One",
-        "mg": "Ye'low One",
-        "en": "Ye'low One"
-      },
-      "code": "#322*64#",
-      "dial": "ussd",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
-        }
-      ],
-      "offer": {
-        "price": 1000,
-        "includes": [
-          "1 Go"
         ],
         "validity": "24h"
       }
@@ -700,21 +645,56 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
         "price": 1000,
         "includes": [
-          "100 Mo",
-          "100 SMS"
+          "100 SMS",
+          "50 Mo jour + 50 Mo nuit"
         ],
         "validity": "30d"
+      }
+    },
+    {
+      "id": "yas-yelow-one",
+      "operator": "yas",
+      "category": "internet",
+      "title": {
+        "fr": "Ye'low One",
+        "mg": "Ye'low One",
+        "en": "Ye'low One"
+      },
+      "code": "#322*64#",
+      "dial": "ussd",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
+        }
+      ],
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "1 Go"
+        ],
+        "validity": "24h"
       }
     },
     {
@@ -736,17 +716,12 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
@@ -776,17 +751,12 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
@@ -821,7 +791,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         }
       ],
       "offer": {
@@ -856,7 +826,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         }
       ],
       "offer": {
@@ -891,7 +861,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         }
       ],
       "offer": {
@@ -926,7 +896,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         }
       ],
       "offer": {
@@ -1031,7 +1001,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         }
       ],
       "offer": {
@@ -1040,8 +1010,7 @@
           "75 Go"
         ],
         "validity": "30d"
-      },
-      "note": "yas.mg/codes-ussd-yas-madagascar… indique 15 Go."
+      }
     },
     {
       "id": "yas-net-month-125000",
@@ -1137,12 +1106,12 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/telma-net"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/codes-ussd-yas-madagascar-comment-activer-vos-donnees-mobiles-en-2026/"
+          "url": "https://services.yas.mg/mobile/offres/telma-net"
         }
       ],
       "offer": {
@@ -1151,8 +1120,7 @@
           "250 Go"
         ],
         "validity": "30d"
-      },
-      "note": "yas.mg/codes-ussd-yas-madagascar… indique 100 Go."
+      }
     },
     {
       "id": "yas-yelow-sms",
@@ -1173,22 +1141,23 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/ye-low"
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
         },
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/internet/"
+          "url": "https://services.yas.mg/mobile/offres/ye-low"
         }
       ],
       "offer": {
         "price": 200,
         "includes": [
-          "125 SMS"
+          "100 SMS vers Yas",
+          "25 SMS vers tous les réseaux"
         ],
         "validity": "24h"
       },
-      "note": "100 SMS vers Yas, 25 vers les autres opérateurs ; une souscription par jour."
+      "note": "Limité à 1 souscription/jour."
     },
     {
       "id": "yas-mora-500",
@@ -1206,6 +1175,11 @@
       "fields": [],
       "status": "official",
       "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
         {
           "type": "official",
           "seen": "2026-12-02",
@@ -1247,6 +1221,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1267,7 +1246,7 @@
       "note": "Renouvellement automatique."
     },
     {
-      "id": "yas-mora-2000",
+      "id": "yas-mora-plus-2000",
       "operator": "yas",
       "category": "mixed",
       "title": {
@@ -1282,6 +1261,11 @@
       "fields": [],
       "status": "official",
       "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
         {
           "type": "official",
           "seen": "2026-12-02",
@@ -1305,7 +1289,7 @@
       "note": "Renouvellement automatique."
     },
     {
-      "id": "yas-mora-5000",
+      "id": "yas-mora-plus-5000",
       "operator": "yas",
       "category": "mixed",
       "title": {
@@ -1320,6 +1304,11 @@
       "fields": [],
       "status": "official",
       "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
         {
           "type": "official",
           "seen": "2026-12-02",
@@ -1361,6 +1350,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1374,7 +1368,7 @@
         "includes": [
           "10 000 Ar de crédit",
           "350 Mo",
-          "100 SMS"
+          "100 SMS vers Yas"
         ],
         "validity": "30d"
       },
@@ -1399,6 +1393,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1413,7 +1412,7 @@
           "15 000 Ar de crédit",
           "5 min international",
           "500 Mo",
-          "150 SMS"
+          "150 SMS vers Yas"
         ],
         "validity": "30d"
       },
@@ -1438,6 +1437,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1452,7 +1456,7 @@
           "30 000 Ar de crédit",
           "10 min international",
           "20 Go",
-          "400 SMS"
+          "400 SMS vers Yas"
         ],
         "validity": "30d"
       },
@@ -1477,6 +1481,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1491,7 +1500,7 @@
           "50 000 Ar de crédit",
           "15 min international",
           "40 Go",
-          "700 SMS"
+          "700 SMS vers Yas"
         ],
         "validity": "30d"
       },
@@ -1516,6 +1525,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/forfait-mixte/"
         },
         {
@@ -1527,7 +1541,7 @@
       "offer": {
         "price": 5000,
         "includes": [
-          "15 min vers l'international"
+          "15 min international"
         ],
         "validity": "24h"
       }
@@ -1551,6 +1565,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
         },
         {
@@ -1567,84 +1586,10 @@
         ],
         "validity": "7d"
       },
-      "note": "En France, chez Free Mobile et SFR."
+      "note": "France (Free Mobile, SFR France)."
     },
     {
-      "id": "yas-roaming-france-14",
-      "operator": "yas",
-      "category": "international",
-      "title": {
-        "fr": "Roaming France 14",
-        "mg": "Roaming France 14",
-        "en": "Roaming France 14"
-      },
-      "code": "#322*111#",
-      "dial": "ussd",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/roaming"
-        }
-      ],
-      "offer": {
-        "price": 60000,
-        "includes": [
-          "6,5 Go",
-          "15 SMS"
-        ],
-        "validity": "14d"
-      },
-      "note": "En France, chez Free Mobile et SFR."
-    },
-    {
-      "id": "yas-roaming-france-30",
-      "operator": "yas",
-      "category": "international",
-      "title": {
-        "fr": "Roaming France 30",
-        "mg": "Roaming France 30",
-        "en": "Roaming France 30"
-      },
-      "code": "#322*112#",
-      "dial": "ussd",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/roaming"
-        }
-      ],
-      "offer": {
-        "price": 100000,
-        "includes": [
-          "12 Go",
-          "20 SMS"
-        ],
-        "validity": "30d"
-      },
-      "note": "En France, chez Free Mobile et SFR."
-    },
-    {
-      "id": "yas-roaming-yas-35000",
+      "id": "yas-roaming-yas-35-000",
       "operator": "yas",
       "category": "international",
       "title": {
@@ -1659,6 +1604,11 @@
       "fields": [],
       "status": "official",
       "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
         {
           "type": "official",
           "seen": "2026-12-02",
@@ -1682,7 +1632,49 @@
       "note": "Comores, Sénégal et Tanzanie."
     },
     {
-      "id": "yas-roaming-yas-65000",
+      "id": "yas-roaming-france-14",
+      "operator": "yas",
+      "category": "international",
+      "title": {
+        "fr": "Roaming France 14",
+        "mg": "Roaming France 14",
+        "en": "Roaming France 14"
+      },
+      "code": "#322*111#",
+      "dial": "ussd",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://services.yas.mg/mobile/offres/roaming"
+        }
+      ],
+      "offer": {
+        "price": 60000,
+        "includes": [
+          "6,5 Go",
+          "15 SMS"
+        ],
+        "validity": "14d"
+      },
+      "note": "France (Free Mobile, SFR France)."
+    },
+    {
+      "id": "yas-roaming-yas-65-000",
       "operator": "yas",
       "category": "international",
       "title": {
@@ -1700,6 +1692,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
         },
         {
@@ -1713,44 +1710,6 @@
         "includes": [
           "10 min",
           "2 Go",
-          "15 SMS"
-        ],
-        "validity": "30d"
-      },
-      "note": "Comores, Sénégal et Tanzanie."
-    },
-    {
-      "id": "yas-roaming-yas-100000",
-      "operator": "yas",
-      "category": "international",
-      "title": {
-        "fr": "Roaming Yas 100 000",
-        "mg": "Roaming Yas 100 000",
-        "en": "Roaming Yas 100 000"
-      },
-      "code": "#322*122#",
-      "dial": "ussd",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
-        },
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://services.yas.mg/mobile/offres/roaming"
-        }
-      ],
-      "offer": {
-        "price": 100000,
-        "includes": [
-          "15 min",
-          "4,2 Go",
           "15 SMS"
         ],
         "validity": "30d"
@@ -1781,6 +1740,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://services.yas.mg/mobile/offres/roaming"
         }
       ],
@@ -1791,7 +1755,92 @@
         ],
         "validity": "7d"
       },
-      "note": "Arabie saoudite."
+      "note": "Arabie Saoudite."
+    },
+    {
+      "id": "yas-roaming-france-30",
+      "operator": "yas",
+      "category": "international",
+      "title": {
+        "fr": "Roaming France 30",
+        "mg": "Roaming France 30",
+        "en": "Roaming France 30"
+      },
+      "code": "#322*112#",
+      "dial": "ussd",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://services.yas.mg/mobile/offres/roaming"
+        }
+      ],
+      "offer": {
+        "price": 100000,
+        "includes": [
+          "12 Go",
+          "20 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "France (Free Mobile, SFR France)."
+    },
+    {
+      "id": "yas-roaming-yas-100-000",
+      "operator": "yas",
+      "category": "international",
+      "title": {
+        "fr": "Roaming Yas 100 000",
+        "mg": "Roaming Yas 100 000",
+        "en": "Roaming Yas 100 000"
+      },
+      "code": "#322*122#",
+      "dial": "ussd",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://services.yas.mg/mobile/offres/roaming"
+        }
+      ],
+      "offer": {
+        "price": 100000,
+        "includes": [
+          "15 min",
+          "4,2 Go",
+          "15 SMS"
+        ],
+        "validity": "30d"
+      },
+      "note": "Comores, Sénégal et Tanzanie."
     },
     {
       "id": "yas-roaming-saudi-14",
@@ -1817,6 +1866,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://services.yas.mg/mobile/offres/roaming"
         }
       ],
@@ -1828,7 +1882,7 @@
         ],
         "validity": "14d"
       },
-      "note": "Arabie saoudite."
+      "note": "Arabie Saoudite."
     },
     {
       "id": "yas-roaming-saudi-30",
@@ -1854,6 +1908,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
+          "url": "https://www.yas.mg/particulier/forfaits-mobiles/roaming/"
+        },
+        {
+          "type": "official",
+          "seen": "2026-12-02",
           "url": "https://services.yas.mg/mobile/offres/roaming"
         }
       ],
@@ -1865,7 +1924,7 @@
         ],
         "validity": "30d"
       },
-      "note": "Arabie saoudite."
+      "note": "Arabie Saoudite."
     },
     {
       "id": "yas-numero",
@@ -2746,15 +2805,15 @@
       "note": "Vers un autre numéro Orange prépayé."
     },
     {
-      "id": "orange-akama-1go",
+      "id": "orange-akama-al-1go",
       "operator": "orange",
       "category": "internet",
       "title": {
-        "fr": "Akama+ 1 Go",
-        "mg": "Akama+ 1 Go",
-        "en": "Akama+ 1 Go"
+        "fr": "Akama Al 1Go",
+        "mg": "Akama Al 1Go",
+        "en": "Akama Al 1Go"
       },
-      "code": "109*2*1000",
+      "code": "222*01",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -2764,11 +2823,11 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama.html"
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
         }
       ],
       "offer": {
-        "price": 1000,
+        "price": null,
         "includes": [
           "1 Go"
         ],
@@ -2776,15 +2835,15 @@
       }
     },
     {
-      "id": "orange-akama-3go",
+      "id": "orange-akama-al-2go",
       "operator": "orange",
       "category": "internet",
       "title": {
-        "fr": "Akama+ 3 Go",
-        "mg": "Akama+ 3 Go",
-        "en": "Akama+ 3 Go"
+        "fr": "Akama Al 2Go",
+        "mg": "Akama Al 2Go",
+        "en": "Akama Al 2Go"
       },
-      "code": "109*2*5000",
+      "code": "222*03",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -2794,27 +2853,27 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama.html"
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
         }
       ],
       "offer": {
-        "price": 5000,
+        "price": null,
         "includes": [
-          "3 Go"
+          "2 Go"
         ],
-        "validity": "7d"
+        "validity": "3d"
       }
     },
     {
-      "id": "orange-akama-20go",
+      "id": "orange-akama-full",
       "operator": "orange",
       "category": "internet",
       "title": {
-        "fr": "Akama+ 20 Go",
-        "mg": "Akama+ 20 Go",
-        "en": "Akama+ 20 Go"
+        "fr": "Akama Full",
+        "mg": "Akama Full",
+        "en": "Akama Full"
       },
-      "code": "109*2*30000",
+      "code": "222*77",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -2824,15 +2883,47 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama.html"
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
         }
       ],
       "offer": {
-        "price": 30000,
+        "price": null,
         "includes": [
-          "20 Go"
+          "1 Go",
+          "1 Go la nuit"
         ],
-        "validity": "30d"
+        "validity": "24h"
+      },
+      "note": "Internet de nuit : de 22 h à 6 h."
+    },
+    {
+      "id": "orange-akama-fun",
+      "operator": "orange",
+      "category": "internet",
+      "title": {
+        "fr": "Akama Fun",
+        "mg": "Akama Fun",
+        "en": "Akama Fun"
+      },
+      "code": "222*9",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
+        }
+      ],
+      "offer": {
+        "price": null,
+        "includes": [
+          "1,4 Go"
+        ],
+        "validity": "5d"
       }
     },
     {
@@ -2896,36 +2987,6 @@
       }
     },
     {
-      "id": "orange-akama-up",
-      "operator": "orange",
-      "category": "internet",
-      "title": {
-        "fr": "Akama Up",
-        "mg": "Akama Up",
-        "en": "Akama Up"
-      },
-      "code": "222*33",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "130 Mo"
-        ],
-        "validity": "24h"
-      }
-    },
-    {
       "id": "orange-akama-plus",
       "operator": "orange",
       "category": "internet",
@@ -2958,15 +3019,15 @@
       "note": "Internet de nuit : de 22 h à 6 h."
     },
     {
-      "id": "orange-akama-al-1go",
+      "id": "orange-akama-up",
       "operator": "orange",
       "category": "internet",
       "title": {
-        "fr": "Akama Al 1 Go",
-        "mg": "Akama Al 1 Go",
-        "en": "Akama Al 1 Go"
+        "fr": "Akama Up",
+        "mg": "Akama Up",
+        "en": "Akama Up"
       },
-      "code": "222*01",
+      "code": "222*33",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -2982,117 +3043,21 @@
       "offer": {
         "price": null,
         "includes": [
-          "1 Go",
-          "1 nuit"
+          "130 Mo"
         ],
         "validity": "24h"
-      },
-      "note": "Internet de nuit : de 22 h à 6 h."
-    },
-    {
-      "id": "orange-akama-full",
-      "operator": "orange",
-      "category": "internet",
-      "title": {
-        "fr": "Akama Full",
-        "mg": "Akama Full",
-        "en": "Akama Full"
-      },
-      "code": "222*77",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "1 Go",
-          "1 Go la nuit"
-        ],
-        "validity": "24h"
-      },
-      "note": "Internet de nuit : de 22 h à 6 h."
-    },
-    {
-      "id": "orange-akama-al-2go",
-      "operator": "orange",
-      "category": "internet",
-      "title": {
-        "fr": "Akama Al 2 Go",
-        "mg": "Akama Al 2 Go",
-        "en": "Akama Al 2 Go"
-      },
-      "code": "222*03",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "2 Go",
-          "3 nuits"
-        ],
-        "validity": "3d"
-      },
-      "note": "Internet de nuit : de 22 h à 6 h."
-    },
-    {
-      "id": "orange-akama-fun",
-      "operator": "orange",
-      "category": "internet",
-      "title": {
-        "fr": "Akama Fun",
-        "mg": "Akama Fun",
-        "en": "Akama Fun"
-      },
-      "code": "222*9",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/akama-et-be-connect.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "1,4 Go"
-        ],
-        "validity": "5d"
       }
     },
     {
-      "id": "orange-allo-15",
+      "id": "orange-akama-plus-1-go",
       "operator": "orange",
-      "category": "calls",
+      "category": "internet",
       "title": {
-        "fr": "Allo 15 min",
-        "mg": "Allo 15 min",
-        "en": "Allo 15 min"
+        "fr": "Akama+ 1 Go",
+        "mg": "Akama+ 1 Go",
+        "en": "Akama+ 1 Go"
       },
-      "code": "109*1*1000",
+      "code": "109*2*1000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3102,27 +3067,27 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/allo.html"
+          "url": "https://www.orange.mg/fr/akama.html"
         }
       ],
       "offer": {
         "price": 1000,
         "includes": [
-          "15 min tous opérateurs"
+          "1 Go"
         ],
         "validity": "24h"
       }
     },
     {
-      "id": "orange-allo-90",
+      "id": "orange-akama-plus-3-go",
       "operator": "orange",
-      "category": "calls",
+      "category": "internet",
       "title": {
-        "fr": "Allo 90 min",
-        "mg": "Allo 90 min",
-        "en": "Allo 90 min"
+        "fr": "Akama+ 3 Go",
+        "mg": "Akama+ 3 Go",
+        "en": "Akama+ 3 Go"
       },
-      "code": "109*1*5000",
+      "code": "109*2*5000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3132,27 +3097,27 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/allo.html"
+          "url": "https://www.orange.mg/fr/akama.html"
         }
       ],
       "offer": {
         "price": 5000,
         "includes": [
-          "1 h 30 tous opérateurs"
+          "3 Go"
         ],
         "validity": "7d"
       }
     },
     {
-      "id": "orange-allo-600",
+      "id": "orange-akama-plus-20-go",
       "operator": "orange",
-      "category": "calls",
+      "category": "internet",
       "title": {
-        "fr": "Allo 600 min",
-        "mg": "Allo 600 min",
-        "en": "Allo 600 min"
+        "fr": "Akama+ 20 Go",
+        "mg": "Akama+ 20 Go",
+        "en": "Akama+ 20 Go"
       },
-      "code": "109*1*30000",
+      "code": "109*2*30000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3162,13 +3127,13 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/allo.html"
+          "url": "https://www.orange.mg/fr/akama.html"
         }
       ],
       "offer": {
         "price": 30000,
         "includes": [
-          "10 h tous opérateurs"
+          "20 Go"
         ],
         "validity": "30d"
       }
@@ -3205,15 +3170,15 @@
       }
     },
     {
-      "id": "orange-mix-kopoze-1000",
+      "id": "orange-allo-15-min",
       "operator": "orange",
-      "category": "mixed",
+      "category": "calls",
       "title": {
-        "fr": "Mix Kopoze 400 Mo",
-        "mg": "Mix Kopoze 400 Mo",
-        "en": "Mix Kopoze 400 Mo"
+        "fr": "Allo 15 min",
+        "mg": "Allo 15 min",
+        "en": "Allo 15 min"
       },
-      "code": "109*3*1000",
+      "code": "109*1*1000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3223,29 +3188,27 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+          "url": "https://www.orange.mg/fr/allo.html"
         }
       ],
       "offer": {
         "price": 1000,
         "includes": [
-          "10 min",
-          "400 Mo",
-          "50 SMS"
+          "15 min tous opérateurs"
         ],
         "validity": "24h"
       }
     },
     {
-      "id": "orange-mix-kopoze-5000",
+      "id": "orange-allo-90-min",
       "operator": "orange",
-      "category": "mixed",
+      "category": "calls",
       "title": {
-        "fr": "Mix Kopoze 2,5 Go",
-        "mg": "Mix Kopoze 2,5 Go",
-        "en": "Mix Kopoze 2,5 Go"
+        "fr": "Allo 90 min",
+        "mg": "Allo 90 min",
+        "en": "Allo 90 min"
       },
-      "code": "109*3*5000",
+      "code": "109*1*5000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3255,29 +3218,27 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+          "url": "https://www.orange.mg/fr/allo.html"
         }
       ],
       "offer": {
         "price": 5000,
         "includes": [
-          "1 h",
-          "2,5 Go",
-          "250 SMS"
+          "1 h 30 tous opérateurs"
         ],
         "validity": "7d"
       }
     },
     {
-      "id": "orange-mix-kopoze-30000",
+      "id": "orange-allo-600-min",
       "operator": "orange",
-      "category": "mixed",
+      "category": "calls",
       "title": {
-        "fr": "Mix Kopoze 15 Go",
-        "mg": "Mix Kopoze 15 Go",
-        "en": "Mix Kopoze 15 Go"
+        "fr": "Allo 600 min",
+        "mg": "Allo 600 min",
+        "en": "Allo 600 min"
       },
-      "code": "109*3*30000",
+      "code": "109*1*30000",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3287,15 +3248,13 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+          "url": "https://www.orange.mg/fr/allo.html"
         }
       ],
       "offer": {
         "price": 30000,
         "includes": [
-          "7 h",
-          "15 Go",
-          "1000 SMS"
+          "10 h tous opérateurs"
         ],
         "validity": "30d"
       }
@@ -3327,7 +3286,7 @@
         "includes": [
           "500 Ar de crédit",
           "25 Mo",
-          "25 SMS"
+          "25 SMS vers Orange"
         ],
         "validity": "24h"
       }
@@ -3359,7 +3318,39 @@
         "includes": [
           "1 000 Ar de crédit",
           "40 Mo",
-          "40 SMS"
+          "40 SMS vers Orange"
+        ],
+        "validity": "24h"
+      }
+    },
+    {
+      "id": "orange-mix-kopoze-400-mo-10min-50-sms",
+      "operator": "orange",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 400 Mo 10min 50 SMS",
+        "mg": "Mix Kopoze 400 Mo 10min 50 SMS",
+        "en": "Mix Kopoze 400 Mo 10min 50 SMS"
+      },
+      "code": "109*3*1000",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+        }
+      ],
+      "offer": {
+        "price": 1000,
+        "includes": [
+          "10 min tous opérateurs",
+          "400 Mo",
+          "50 SMS"
         ],
         "validity": "24h"
       }
@@ -3391,7 +3382,7 @@
         "includes": [
           "2 000 Ar de crédit",
           "100 Mo",
-          "50 SMS"
+          "50 SMS vers Orange"
         ],
         "validity": "3d"
       }
@@ -3423,7 +3414,39 @@
         "includes": [
           "5 000 Ar de crédit",
           "200 Mo",
-          "100 SMS"
+          "100 SMS vers Orange"
+        ],
+        "validity": "7d"
+      }
+    },
+    {
+      "id": "orange-mix-kopoze-2-5-go-60min-250-sms",
+      "operator": "orange",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 2,5 Go 60min 250 SMS",
+        "mg": "Mix Kopoze 2,5 Go 60min 250 SMS",
+        "en": "Mix Kopoze 2,5 Go 60min 250 SMS"
+      },
+      "code": "109*3*5000",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+        }
+      ],
+      "offer": {
+        "price": 5000,
+        "includes": [
+          "1 h tous opérateurs",
+          "2,5 Go",
+          "250 SMS"
         ],
         "validity": "7d"
       }
@@ -3455,7 +3478,7 @@
         "includes": [
           "10 000 Ar de crédit",
           "300 Mo",
-          "100 SMS",
+          "100 SMS vers Orange",
           "5 min international"
         ],
         "validity": "30d"
@@ -3488,7 +3511,7 @@
         "includes": [
           "20 000 Ar de crédit",
           "500 Mo",
-          "200 SMS",
+          "200 SMS vers Orange",
           "10 min international"
         ],
         "validity": "30d"
@@ -3521,8 +3544,40 @@
         "includes": [
           "30 000 Ar de crédit",
           "1 Go",
-          "400 SMS",
+          "400 SMS vers Orange",
           "10 min international"
+        ],
+        "validity": "30d"
+      }
+    },
+    {
+      "id": "orange-mix-kopoze-15-go-420min-1000-sms",
+      "operator": "orange",
+      "category": "mixed",
+      "title": {
+        "fr": "Mix Kopoze 15 Go 420min 1000 SMS",
+        "mg": "Mix Kopoze 15 Go 420min 1000 SMS",
+        "en": "Mix Kopoze 15 Go 420min 1000 SMS"
+      },
+      "code": "109*3*30000",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/mix-kopoze-forfait-combinant-appels-internet-et-sms.html"
+        }
+      ],
+      "offer": {
+        "price": 30000,
+        "includes": [
+          "7 h tous opérateurs",
+          "15 Go",
+          "1000 SMS"
         ],
         "validity": "30d"
       }
@@ -3554,7 +3609,7 @@
         "includes": [
           "50 000 Ar de crédit",
           "2 Go",
-          "600 SMS",
+          "600 SMS vers Orange",
           "15 min international"
         ],
         "validity": "30d"
@@ -3587,7 +3642,7 @@
         "includes": [
           "100 000 Ar de crédit",
           "4 Go",
-          "800 SMS",
+          "800 SMS vers Orange",
           "30 min international"
         ],
         "validity": "30d"
@@ -3620,7 +3675,7 @@
         "includes": [
           "150 000 Ar de crédit",
           "6 Go",
-          "900 SMS",
+          "900 SMS vers Orange",
           "30 min international"
         ],
         "validity": "30d"
@@ -3651,15 +3706,15 @@
       "note": "Roaming : achat d'offres à l'étranger."
     },
     {
-      "id": "orange-hello-monde-5",
+      "id": "orange-hello-horizon-15",
       "operator": "orange",
       "category": "international",
       "title": {
-        "fr": "Hello Monde 5",
-        "mg": "Hello Monde 5",
-        "en": "Hello Monde 5"
+        "fr": "Hello Horizon 15",
+        "mg": "Hello Horizon 15",
+        "en": "Hello Horizon 15"
       },
-      "code": "224*8*1",
+      "code": "224*8*5",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3669,38 +3724,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/hello-monde.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "5 min"
-        ],
-        "validity": "24h"
-      },
-      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande."
-    },
-    {
-      "id": "orange-hello-monde-15",
-      "operator": "orange",
-      "category": "international",
-      "title": {
-        "fr": "Hello Monde 15",
-        "mg": "Hello Monde 15",
-        "en": "Hello Monde 15"
-      },
-      "code": "224*8*2",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/hello-monde.html"
+          "url": "https://www.orange.mg/fr/hello-horizon.html"
         }
       ],
       "offer": {
@@ -3710,38 +3734,7 @@
         ],
         "validity": "24h"
       },
-      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande."
-    },
-    {
-      "id": "orange-hello-monde-40",
-      "operator": "orange",
-      "category": "international",
-      "title": {
-        "fr": "Hello Monde 40",
-        "mg": "Hello Monde 40",
-        "en": "Hello Monde 40"
-      },
-      "code": "224*8*3",
-      "dial": "call",
-      "kind": "action",
-      "confirm": true,
-      "fields": [],
-      "status": "official",
-      "sources": [
-        {
-          "type": "official",
-          "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/hello-monde.html"
-        }
-      ],
-      "offer": {
-        "price": null,
-        "includes": [
-          "40 min"
-        ],
-        "validity": "24h"
-      },
-      "note": "Australie, Canada, Chine, États-Unis, France, Inde, La Réunion, Thaïlande."
+      "note": "Italie, Maurice, Emirates Arabes Unis."
     },
     {
       "id": "orange-hello-horizon-5",
@@ -3772,18 +3765,18 @@
         ],
         "validity": "24h"
       },
-      "note": "Italie, Maurice, Émirats arabes unis."
+      "note": "Italie, Maurice, Emirates Arabes Unis."
     },
     {
-      "id": "orange-hello-horizon-15",
+      "id": "orange-hello-monde-15",
       "operator": "orange",
       "category": "international",
       "title": {
-        "fr": "Hello Horizon 15",
-        "mg": "Hello Horizon 15",
-        "en": "Hello Horizon 15"
+        "fr": "Hello Monde 15",
+        "mg": "Hello Monde 15",
+        "en": "Hello Monde 15"
       },
-      "code": "224*8*5",
+      "code": "224*8*2",
       "dial": "call",
       "kind": "action",
       "confirm": true,
@@ -3793,7 +3786,7 @@
         {
           "type": "official",
           "seen": "2026-12-02",
-          "url": "https://www.orange.mg/fr/hello-horizon.html"
+          "url": "https://www.orange.mg/fr/hello-monde.html"
         }
       ],
       "offer": {
@@ -3803,7 +3796,69 @@
         ],
         "validity": "24h"
       },
-      "note": "Italie, Maurice, Émirats arabes unis."
+      "note": "Australie, Canada, Chine, Etats Unis, France, Inde, La Réunion, Thaïlande."
+    },
+    {
+      "id": "orange-hello-monde-40",
+      "operator": "orange",
+      "category": "international",
+      "title": {
+        "fr": "Hello Monde 40",
+        "mg": "Hello Monde 40",
+        "en": "Hello Monde 40"
+      },
+      "code": "224*8*3",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/hello-monde.html"
+        }
+      ],
+      "offer": {
+        "price": null,
+        "includes": [
+          "40 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Australie, Canada, Chine, Etats Unis, France, Inde, La Réunion, Thaïlande."
+    },
+    {
+      "id": "orange-hello-monde-5",
+      "operator": "orange",
+      "category": "international",
+      "title": {
+        "fr": "Hello Monde 5",
+        "mg": "Hello Monde 5",
+        "en": "Hello Monde 5"
+      },
+      "code": "224*8*1",
+      "dial": "call",
+      "kind": "action",
+      "confirm": true,
+      "fields": [],
+      "status": "official",
+      "sources": [
+        {
+          "type": "official",
+          "seen": "2026-12-02",
+          "url": "https://www.orange.mg/fr/hello-monde.html"
+        }
+      ],
+      "offer": {
+        "price": null,
+        "includes": [
+          "5 min"
+        ],
+        "validity": "24h"
+      },
+      "note": "Australie, Canada, Chine, Etats Unis, France, Inde, La Réunion, Thaïlande."
     },
     {
       "id": "orange-numero",

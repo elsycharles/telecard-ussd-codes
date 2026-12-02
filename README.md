@@ -2,12 +2,13 @@
 
 Les codes USSD de **Yas** (ex-Telma) et **MVola**, d'**Orange** et **Orange
 Money**, et d'**Airtel** et **Airtel Money**, rassemblés dans
-[`codes.json`](codes.json). Ils viennent des sites des opérateurs et du web, et
-sont revérifiés chaque jour sur les sites officiels.
+[`codes.json`](codes.json). Ils viennent des sites des opérateurs et du web.
+Chaque jour, des robots relisent les sites officiels et mettent le catalogue à
+jour tout seuls : forfaits nouveaux, prix changés, offres retirées, codes disparus.
 
-Le catalogue est fait pour l'application [TeleCard](https://github.com/elsycharles/telecard-android),
-qui l'intègre et peut importer une version plus récente. Il est libre pour
-tout autre usage :
+Le catalogue est fait pour l'application [TeleCard](https://github.com/elsycharles/telecard-android).
+Elle l'intègre, puis télécharge la version publiée une fois par jour et à la
+demande. Il est libre pour tout autre usage :
 
 ```
 https://raw.githubusercontent.com/elsycharles/telecard-ussd-codes/main/codes.json
@@ -28,10 +29,12 @@ Chaque code cite ses sources (lien et date de lecture) et porte un statut :
 | `tested` | Quelqu'un l'a composé sur son téléphone et l'a vu marcher (date, sans lien). |
 | `unverified` | Seuls d'autres sites le donnent. À essayer avec prudence. |
 
-| Opérateur | Sources officielles lues | Comment |
+| Opérateur | Sources officielles | Mis à jour |
 |---|---|---|
-| Yas / MVola | yas.mg, services.yas.mg, mvola.mg | toutes les pages, via leurs plans de site |
-| Orange / Orange Money | orange.mg | toutes les pages liées depuis « Codes utiles » |
+| Yas | forfaits de yas.mg et de services.yas.mg | **chaque jour, par un robot** ([`ussd_codes/yas.py`](ussd_codes/yas.py)) |
+| Yas / MVola | autres pages de yas.mg, services.yas.mg, mvola.mg | à la main, revérifiés chaque jour |
+| Orange | pages des forfaits de orange.mg | **chaque jour, par un robot** ([`ussd_codes/orange.py`](ussd_codes/orange.py)) |
+| Orange / Orange Money | « Codes utiles » de orange.mg | **chaque jour, par un robot** ; nommés à la main |
 | Airtel / Airtel Money | conditions générales d'Airtel Money, pages Facebook et X d'Airtel | **à la main** : le site airtel.mg ne se lit pas automatiquement |
 
 Airtel publie très peu de codes. La plupart des siens sont donc `unverified` :
@@ -109,22 +112,45 @@ La validation (`ussd_codes/model.py`) refuse de publier un code qui les enfreint
 
 ## Comment ça marche
 
-`sources/` contient un fichier par opérateur, écrit à la main. `codes.json` est
-généré à partir de ces fichiers, et ne doit jamais être modifié directement.
+| Dossier | Écrit par | Contient |
+|---|---|---|
+| [`sources/`](sources) | des personnes | un fichier par opérateur : ses codes, nommés en trois langues |
+| [`scraped/`](scraped) | les robots | ce qu'ils lisent chaque jour : les forfaits de Yas et d'Orange, la liste « Codes utiles » d'Orange |
+| [`state.json`](state.json) | les robots | depuis quand un code écrit à la main n'est plus sur ses pages officielles |
+| [`codes.json`](codes.json) | `ussd_codes.build` | le catalogue publié, fait des trois : ne jamais le modifier à la main |
 
-[`.github/workflows/verify.yml`](.github/workflows/verify.yml) tourne chaque
-jour, et à la demande depuis l'onglet *Actions* :
+Un code présent à la fois dans `sources/` et `scraped/` garde son nom et sa
+description écrits à la main ; le robot ne lui apporte que le prix, le contenu
+du forfait et ses sources.
+
+[`.github/workflows/update.yml`](.github/workflows/update.yml) tourne chaque
+jour (et à la demande depuis l'onglet *Actions*) :
 
 1. il lance les tests ;
-2. il relit chaque page officielle citée, avec un robot identifié
-   (`TeleCardUssdCodesBot`) qui respecte `robots.txt` ;
-3. si chaque code officiel est toujours sur sa page, il met `checkedAt` à jour.
-   Il liste aussi les codes vus sur ces pages qui ne sont ni dans le
-   catalogue, ni dans [`excluded.json`](excluded.json).
+2. **les robots relisent les forfaits et les listes de codes** sur les sites des
+   opérateurs, avec un robot identifié (`TeleCardUssdCodesBot`) qui respecte
+   `robots.txt` et attend une seconde entre deux pages. Un forfait nouveau est
+   ajouté, un prix ou un contenu changé est mis à jour, une offre retirée
+   disparaît ;
+3. **chaque code écrit à la main est cherché sur ses pages officielles.** Un code
+   absent de toutes ses pages trois jours de suite est retiré du catalogue, et
+   revient le jour où il réapparaît ;
+4. `codes.json` est reconstruit et publié. `updatedAt` ne change que si un code
+   change ; `checkedAt` change chaque jour où tous les sites ont été lus ;
+5. un code vu sur une page officielle, mais ni décrit ni écarté, ouvre une issue
+   « Nouveaux codes à classer ». Il faut lui donner un nom en trois langues, ce
+   qu'un robot ne sait pas faire sans se tromper.
 
-Si un code a disparu de sa page, ou si une page ne répond plus, **rien n'est
-modifié**. L'exécution échoue et GitHub envoie un e-mail : un robot ne retire et
-ne change jamais un code.
+Les robots ne peuvent pas casser le catalogue :
+
+- si un site ne répond pas, ou si un robot trouve moins de la moitié de ce qu'il
+  trouvait la veille, **la liste de la veille est gardée** ;
+- si une page perd d'un coup la plupart de ses codes, c'est qu'elle a été
+  refaite : ses codes ne sont pas retirés ;
+- ce qu'écrit un robot passe par les mêmes règles de sécurité qu'un code écrit à
+  la main.
+
+Dans ces trois cas l'exécution est marquée en échec, et GitHub envoie un e-mail.
 
 ## Proposer un code
 
@@ -133,6 +159,8 @@ ne change jamais un code.
   numéro. N'écrivez jamais votre vrai code secret.
 - **Directement** : ajoutez une entrée dans `sources/<opérateur>.json`, lancez
   `python -m ussd_codes.build`, puis ouvrez une pull request avec `codes.json`.
+  Les forfaits de Yas et d'Orange n'ont pas besoin de vous : les robots les
+  suivent.
   Pour un code essayé sur votre téléphone, la source s'écrit
   `{"type": "tested", "seen": "AAAA-MM-JJ"}`.
 
@@ -154,16 +182,16 @@ exprès, chacun avec sa raison et sa source :
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 python -m pytest -q                  # tests, hors ligne
-python -m ussd_codes.build           # sources/ -> codes.json
-python -m ussd_codes.build --check   # valide codes.json, et vérifie qu'il suit sources/
-python -m ussd_codes.verify          # relit les pages officielles
+python -m ussd_codes.update          # robots + vérification + codes.json, comme chaque jour
+python -m ussd_codes.build           # sources/ + scraped/ -> codes.json, sans réseau
+python -m ussd_codes.build --check   # valide codes.json, et vérifie qu'il suit les fichiers
 ```
 
 ## Licence
 
 Copyright (C) 2026 Elsy Charles.
 
-* **Données** : `codes.json`, `sources/*.json` et `excluded.json` sont des
+* **Données** : `codes.json`, `sources/*.json`, `scraped/*.json` et `excluded.json` sont des
   données ouvertes sous licence [CC BY-SA 4.0](LICENSE-DATA). Vous pouvez les
   réutiliser, y compris commercialement, en citant « TeleCard USSD codes,
   https://github.com/elsycharles/telecard-ussd-codes » et en partageant vos

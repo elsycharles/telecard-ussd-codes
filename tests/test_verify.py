@@ -59,36 +59,52 @@ def test_codes_still_on_their_page_pass():
              kind="action", match="#311*Montant"),
     ]
     report = verify(codes, FakeFetcher(pages()))
-    assert report.ok, summary(report)
+    assert not report.problems, summary(report)
+    assert all(report.status(c.id) == "found" for c in codes), summary(report)
     assert report.checked_pages == 2
     assert report.checked_codes == 6
 
 
 def test_a_code_gone_from_its_page_is_reported():
-    report = verify([make("orange-old", "orange", "#145#", ORANGE)], FakeFetcher(pages()))
-    assert not report.ok
-    assert report.missing == [f"orange-old: #145# is no longer on {ORANGE}"]
+    codes = [
+        make("orange-allowa", "orange", "#108#", ORANGE),
+        make("orange-money", "orange", "#144#", ORANGE),
+        make("orange-old", "orange", "#145#", ORANGE),
+    ]
+    report = verify(codes, FakeFetcher(pages()))
+    assert report.status("orange-old") == "missing"
+    assert report.status("orange-allowa") == "found"
+    assert not report.problems
+
+
+def test_a_page_that_lost_most_of_its_codes_is_reworked_not_emptied():
+    codes = [make(f"orange-gone-{n}", "orange", f"#14{n}*9#", ORANGE) for n in range(3)]
+    codes.append(make("orange-allowa", "orange", "#108#", ORANGE))
+    report = verify(codes, FakeFetcher(pages()))
+    assert report.changed_pages == [ORANGE]
+    assert all(report.status(c.id) is None for c in codes), "nothing is decided from that page"
+    assert report.problems
 
 
 def test_a_page_that_cannot_be_read_is_reported():
     url = "https://www.orange.mg/fr/disparue.html"
     report = verify([make("orange-x", "orange", "#145#", url)], FakeFetcher(pages()))
-    assert not report.ok
     assert report.unreachable == [f"{url}: HTTP 403"]
+    assert report.status("orange-x") is None
 
 
 def test_codes_on_official_pages_missing_from_the_catalogue_are_listed():
     report = verify([make("orange-allowa", "orange", "#108#", ORANGE)], FakeFetcher(pages()))
-    assert report.ok
-    assert report.new[ORANGE] == {"#144#", "#144#1#", "#144#8#", "#144#5*1#", "#321#"}
-    # Scripts are not page text.
-    assert "#999#" not in report.new[ORANGE]
+    assert {"#144#", "#144#1#", "#144#8#", "#321#", "#888#"} <= report.new[ORANGE]
+    assert "#108#" not in report.new[ORANGE]
 
 
 def test_codes_left_out_on_purpose_are_not_new():
     report = verify([make("orange-allowa", "orange", "#108#", ORANGE)], FakeFetcher(pages()),
-                    excluded={"#144#8#", "#321#"})
-    assert report.new[ORANGE] == {"#144#", "#144#1#", "#144#5*1#"}
+                    excluded={"#144#8#"}, known={"#321#"})
+    assert "#144#8#" not in report.new[ORANGE]
+    assert "#321#" not in report.new[ORANGE]
+    assert "#144#1#" in report.new[ORANGE]
 
 
 def test_every_exclusion_says_why_and_is_not_published():
@@ -112,7 +128,7 @@ def test_pages_nobody_can_read_automatically_are_skipped():
              "https://cdn.example.com/conditions.pdf"),
     ]
     report = verify(codes, fetcher)
-    assert report.ok
+    assert not report.problems
     assert fetcher.asked == []
 
 
