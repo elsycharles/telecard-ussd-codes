@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updatedAt": "2026-12-02",
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "country": "MG",
   "note": "USSD codes of the Madagascar operators. status is 'official' when an operator's own page or account gives the code, 'unverified' when only other sites do. confirm is true for every code that does something (buys, sends, withdraws, pays): ask before dialling it. Generated from sources/*.json; do not edit by hand.",
   "license": "CC-BY-SA-4.0",
